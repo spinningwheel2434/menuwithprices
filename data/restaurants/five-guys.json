@@ -1,0 +1,71 @@
+{
+  "name": "Five Guys",
+  "slug": "five-guys",
+  "initials": "FG",
+  "color": "#b91c1c",
+  "primaryCategory": "Burgers",
+  "categories": ["Burgers", "Craft Burgers", "Fast Casual", "Hot Dogs"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US restaurant and pickup order estimates",
+  "shortDescription": "Fast-casual burger spot famous for double-patty burgers with 15 free toppings, peanut-oil fries, and custom milkshakes.",
+  "about": "Five Guys serves fresh hand-formed beef burgers, kosher-style hot dogs, grilled cheese sandwiches, and hand-cut fries cooked in peanut oil. Every regular burger comes with two patties (while 'Little' burgers come with one patty), and all 15 standard toppings—including grilled mushrooms, grilled onions, and jalapenos—are free.",
+  "tips": [
+    "A Little Cheeseburger has one patty instead of two and saves around $2 while still letting you load unlimited free toppings.",
+    "Order a Little Fry to share between two people—Five Guys always includes an extra scoop of fries in the bag.",
+    "Milkshake mix-ins like Oreo, bacon, and peanut butter are included in the base milkshake price.",
+    "Five Guys pricing varies noticeably by state and metro area, so confirm your local store online before ordering."
+  ],
+  "faqs": [
+    {
+      "q": "How much does a Five Guys Cheeseburger cost?",
+      "a": "A regular two-patty Cheeseburger typically costs $10.29 to $11.59, while a single-patty Little Cheeseburger runs $8.29 to $9.49."
+    },
+    {
+      "q": "Does Five Guys offer combo meals?",
+      "a": "No. Five Guys prices burgers, hot dogs, fries, and drinks individually rather than bundling them into discounted combo meals."
+    },
+    {
+      "q": "Are Five Guys toppings free?",
+      "a": "Yes. All 15 standard burger and hot dog toppings, including cheese-free add-ons like grilled onions, mushrooms, jalapenos, and sauces, are included at no extra cost."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Burgers",
+      "items": [
+        { "name": "Little Hamburger (Single Patty)", "price": 9.50, "isStartingPrice": true, "bestValue": true },
+        { "name": "Little Cheeseburger (Single Patty)", "price": 10.29, "isStartingPrice": true },
+        { "name": "Hamburger (Two Patties)", "price": 11.49, "isStartingPrice": true },
+        { "name": "Cheeseburger (Two Patties)", "price": 12.19, "isStartingPrice": true },
+        { "name": "Bacon Cheeseburger (Two Patties)", "price": 14.09, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Dogs & Sandwiches",
+      "items": [
+        { "name": "Grilled Cheese", "price": 6.50, "isStartingPrice": true, "bestValue": true },
+        { "name": "Veggie Sandwich", "price": 6.50, "isStartingPrice": true },
+        { "name": "Kosher-Style Hot Dog", "price": 7.00, "isStartingPrice": true },
+        { "name": "Bacon Cheese Dog", "price": 8.79, "isStartingPrice": true },
+        { "name": "BLT Sandwich", "price": 8.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Fries",
+      "items": [
+        { "name": "Little Fries (Regular or Cajun)", "price": 5.89, "isStartingPrice": true, "bestValue": true },
+        { "name": "Regular Fries (Regular or Cajun)", "price": 7.00, "isStartingPrice": true },
+        { "name": "Large Fries (Regular or Cajun)", "price": 8.50, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Drinks & Shakes",
+      "items": [
+        { "name": "Regular Fountain Drink", "price": 3.29, "isStartingPrice": true, "bestValue": true },
+        { "name": "Large Fountain Drink", "price": 3.69, "isStartingPrice": true },
+        { "name": "Five Guys Milkshake (Free Mix-Ins)", "price": 6.25, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

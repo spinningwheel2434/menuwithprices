@@ -1,0 +1,109 @@
+{
+  "name": "McDonald's",
+  "slug": "mcdonalds",
+  "initials": "MC",
+  "color": "#dc2626",
+  "primaryCategory": "Burgers",
+  "categories": ["Burgers", "Fast Food", "Breakfast", "Chicken", "Coffee"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US franchise drive-thru and app estimates",
+  "shortDescription": "The largest US burger and breakfast drive-thru chain, known for the Big Mac, Quarter Pounder, McNuggets, and Egg McMuffin.",
+  "about": "McDonald's serves burgers, crispy chicken sandwiches, Chicken McNuggets, McCafe espresso drinks, and morning McMuffin and McGriddles breakfasts across more than 13,000 US restaurants. Prices vary notably by franchise owner and city, with mobile app bundles and McValue deals often reducing combo costs.",
+  "tips": [
+    "Combo meals and McValue Meal Deals generally cost less than buying a sandwich, fries, and drink individually.",
+    "The MyMcDonald's app regularly runs daily mobile coupons, free fry offers, and localized $5 meal deals.",
+    "Airport, tollway plaza, and downtown metro locations typically price burgers and meals higher than suburban drive-thrus.",
+    "Check your local store inside the official app or menu board for exact franchise pricing before ordering."
+  ],
+  "faqs": [
+    {
+      "q": "How much does a Big Mac cost at McDonald's in 2026?",
+      "a": "Across most US markets, a standalone Big Mac runs between $5.79 and $6.79, while a medium Big Mac Extra Value Meal typically costs $9.29 to $11.49."
+    },
+    {
+      "q": "Does McDonald's offer delivery?",
+      "a": "Yes. McDelivery is available through the McDonald's app and third-party platforms like DoorDash and Uber Eats, though delivery menu prices are usually 15% to 25% higher than in-store."
+    },
+    {
+      "q": "What is the best value on the McDonald's menu?",
+      "a": "McValue items like the McChicken, McDouble, and 4-piece Chicken McNuggets, plus 20-piece or 40-piece McNuggets share packs, offer the lowest cost per serving."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "McValue & Meal Deals",
+      "items": [
+        { "name": "McValue $4 Breakfast Meal Deal", "price": 4.00, "isStartingPrice": true, "bestValue": true },
+        { "name": "McValue $5 Meal Deal (McDouble or McChicken)", "price": 5.00, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Burgers",
+      "items": [
+        { "name": "Hamburger", "price": 2.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Cheeseburger", "price": 2.89, "isStartingPrice": true },
+        { "name": "McDouble", "price": 2.99, "isStartingPrice": true },
+        { "name": "Big Mac", "price": 5.79, "isStartingPrice": true },
+        { "name": "Quarter Pounder with Cheese", "price": 5.79, "isStartingPrice": true },
+        { "name": "Double Quarter Pounder with Cheese", "price": 7.69, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Combo Meals",
+      "items": [
+        { "name": "McChicken Medium Meal", "price": 8.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "6-Piece McNuggets Medium Meal", "price": 8.49, "isStartingPrice": true },
+        { "name": "Big Mac Medium Meal", "price": 9.99, "isStartingPrice": true },
+        { "name": "10-Piece McNuggets Medium Meal", "price": 10.49, "isStartingPrice": true },
+        { "name": "Quarter Pounder with Cheese Medium Meal", "price": 10.69, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Chicken & McNuggets",
+      "items": [
+        { "name": "4-Piece Chicken McNuggets", "price": 2.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "McChicken", "price": 2.99, "isStartingPrice": true },
+        { "name": "6-Piece Chicken McNuggets", "price": 4.39, "isStartingPrice": true },
+        { "name": "McCrispy Chicken Sandwich", "price": 4.80, "isStartingPrice": true },
+        { "name": "10-Piece Chicken McNuggets", "price": 4.49, "isStartingPrice": true },
+        { "name": "20-Piece Chicken McNuggets", "price": 7.00, "isStartingPrice": true },
+        { "name": "40-Piece Chicken McNuggets", "price": 13.19, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Breakfast",
+      "items": [
+        { "name": "Hash Browns", "price": 2.39, "isStartingPrice": true, "bestValue": true },
+        { "name": "Sausage McMuffin", "price": 2.99, "isStartingPrice": true },
+        { "name": "Egg McMuffin", "price": 4.89, "isStartingPrice": true },
+        { "name": "Sausage, Egg & Cheese McGriddles", "price": 5.49, "isStartingPrice": true },
+        { "name": "Big Breakfast with Hotcakes", "price": 7.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Fries & Sides",
+      "items": [
+        { "name": "Small French Fries", "price": 2.79, "isStartingPrice": true, "bestValue": true },
+        { "name": "Medium French Fries", "price": 3.79, "isStartingPrice": true },
+        { "name": "Large French Fries", "price": 4.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "McCafe & Drinks",
+      "items": [
+        { "name": "Medium Soft Drink", "price": 1.79, "isStartingPrice": true, "bestValue": true },
+        { "name": "McCafe Iced Coffee (Medium)", "price": 3.29, "isStartingPrice": true },
+        { "name": "McCafe Caramel Frappe (Medium)", "price": 4.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        { "name": "Baked Apple Pie", "price": 1.89, "isStartingPrice": true, "bestValue": true },
+        { "name": "Vanilla Cone", "price": 2.19, "isStartingPrice": true },
+        { "name": "Oreo McFlurry (Regular)", "price": 4.29, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

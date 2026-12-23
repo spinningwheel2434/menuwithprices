@@ -1,0 +1,78 @@
+{
+  "name": "Burger King",
+  "slug": "burger-king",
+  "initials": "BK",
+  "color": "#ea580c",
+  "primaryCategory": "Burgers",
+  "categories": ["Burgers", "Fast Food", "Chicken", "Breakfast"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "US franchise drive-thru and app estimates",
+  "shortDescription": "Flame-grilled burger chain famous for the Whopper, Chicken Fries, Croissan'wiches, and Your Way Meal bundles.",
+  "about": "Burger King centers its menu around flame-grilled beef Whoppers, Royal Crispy Chicken sandwiches, Chicken Fries, and morning Croissan'wich breakfast combos. Franchise pricing varies by region, while digital paper coupons and Royal Perks app deals frequently discount Whopper meals and multi-sandwich bundles.",
+  "tips": [
+    "Duo and Trio meal bundles and Royal Perks app coupons usually undercut standard a la carte Whopper Meal pricing.",
+    "Ordering classic Double Cheeseburgers or Value Menu items keeps individual meals under $5.",
+    "Travel-plaza and airport Burger King counters typically charge noticeably more than neighborhood drive-thrus.",
+    "Check the Burger King app for your local store before ordering to verify current franchise prices."
+  ],
+  "faqs": [
+    {
+      "q": "How much does a Whopper cost at Burger King?",
+      "a": "A standalone Whopper typically costs $6.19 to $8.04 across US stores, while a Whopper Meal generally starts around $8.39 to $9.50+."
+    },
+    {
+      "q": "Does Burger King offer delivery?",
+      "a": "Yes. You can order Burger King delivery via the BK app, DoorDash, Uber Eats, and Grubhub, though delivery prices are generally higher than drive-thru boards."
+    },
+    {
+      "q": "What is the best value deal at Burger King?",
+      "a": "The $5 Your Way Meal or $7 Trio bundle in the app, along with 8-piece Chicken Fries, give the best price-to-portion ratio."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Flame-Grilled Burgers",
+      "items": [
+        { "name": "Cheeseburger", "price": 2.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Double Cheeseburger", "price": 3.49, "isStartingPrice": true },
+        { "name": "Whopper Jr.", "price": 3.89, "isStartingPrice": true },
+        { "name": "Whopper", "price": 6.69, "isStartingPrice": true },
+        { "name": "Whopper with Cheese", "price": 7.99, "isStartingPrice": true },
+        { "name": "Bacon King", "price": 8.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Meals",
+      "items": [
+        { "name": "$5 Your Way Meal", "price": 5.00, "isStartingPrice": true, "bestValue": true },
+        { "name": "$7 Your Way Meal", "price": 7.00, "isStartingPrice": true },
+        { "name": "Whopper Jr. Medium Meal", "price": 7.99, "isStartingPrice": true },
+        { "name": "Whopper Medium Meal", "price": 9.49, "isStartingPrice": true },
+        { "name": "Royal Crispy Chicken Medium Meal", "price": 9.99, "isStartingPrice": true },
+        { "name": "Bacon King Medium Meal", "price": 12.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Chicken & Sides",
+      "items": [
+        { "name": "8-Piece Chicken Nuggets", "price": 3.19, "isStartingPrice": true, "bestValue": true },
+        { "name": "9-Piece Chicken Fries", "price": 4.79, "isStartingPrice": true },
+        { "name": "Royal Crispy Chicken Sandwich", "price": 6.29, "isStartingPrice": true },
+        { "name": "Medium French Fries", "price": 3.29, "isStartingPrice": true },
+        { "name": "Medium Onion Rings", "price": 3.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Breakfast & Drinks",
+      "items": [
+        { "name": "Egg & Cheese Croissan'wich", "price": 3.29, "isStartingPrice": true, "bestValue": true },
+        { "name": "Bacon, Egg & Cheese Croissan'wich", "price": 4.29, "isStartingPrice": true },
+        { "name": "Sausage, Egg & Cheese Croissan'wich", "price": 4.49, "isStartingPrice": true },
+        { "name": "Fully Loaded Croissan'wich", "price": 5.79, "isStartingPrice": true },
+        { "name": "Medium Soft Drink", "price": 2.69, "isStartingPrice": true },
+        { "name": "Oreo Shake", "price": 4.29, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

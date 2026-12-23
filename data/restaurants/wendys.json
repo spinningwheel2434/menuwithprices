@@ -1,0 +1,81 @@
+{
+  "name": "Wendy's",
+  "slug": "wendys",
+  "initials": "WS",
+  "color": "#b91c1c",
+  "primaryCategory": "Burgers",
+  "categories": ["Burgers", "Fast Food", "Chicken", "Breakfast"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "US national drive-thru and app estimates",
+  "shortDescription": "Known for fresh never-frozen square beef burgers like the Baconator, Dave's Single, Biggie Bags, and Frosty desserts.",
+  "about": "Wendy's pairs classic square-patty hamburgers and spicy chicken sandwiches with chili, baked potatoes, and Frosty treats. Alongside premium combos like the Baconator, most stores run Biggie Bag value bundles that include a sandwich, nuggets, fries, and a drink.",
+  "tips": [
+    "Biggie Bag bundles around $5 to $7 typically offer far more food per dollar than a standard single-burger combo.",
+    "The Wendy's app regularly posts mobile-only BOGO sandwich deals and free fry coupons.",
+    "Prices at travel plazas, airports, and major metro stores usually sit above suburban drive-thru averages.",
+    "Check your local Wendy's menu board or app before ordering to confirm regional pricing."
+  ],
+  "faqs": [
+    {
+      "q": "How much is a Baconator Combo at Wendy's?",
+      "a": "A standalone Baconator typically costs $8.59 to $8.79, while a full Baconator Combo runs around $12.39+ depending on size and local market."
+    },
+    {
+      "q": "Does Wendy's serve breakfast?",
+      "a": "Yes. Most US Wendy's locations serve breakfast in the morning, featuring the Breakfast Baconator, Honey Butter Chicken Biscuit, and Seasoned Potatoes."
+    },
+    {
+      "q": "What is the best value meal at Wendy's?",
+      "a": "The Jr. Bacon Cheeseburger or Crispy Chicken Biggie Bag gives you a main sandwich, 4-piece nuggets, small fries, and a drink at a bundle price."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Hamburgers",
+      "items": [
+        { "name": "Jr. Cheeseburger", "price": 2.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Double Stack", "price": 3.79, "isStartingPrice": true },
+        { "name": "Dave's Single", "price": 6.30, "isStartingPrice": true },
+        { "name": "Dave's Double", "price": 8.49, "isStartingPrice": true },
+        { "name": "Baconator", "price": 8.59, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Combos & Biggie Deals",
+      "items": [
+        { "name": "Biggie Bites ($4 Tier)", "price": 4.00, "isStartingPrice": true, "bestValue": true },
+        { "name": "Jr. Bacon Cheeseburger Biggie Bag", "price": 6.00, "isStartingPrice": true },
+        { "name": "Biggie Bundle ($8 Tier)", "price": 8.00, "isStartingPrice": true },
+        { "name": "Dave's Single Combo", "price": 7.99, "isStartingPrice": true },
+        { "name": "Spicy Chicken Sandwich Combo", "price": 11.49, "isStartingPrice": true },
+        { "name": "Baconator Combo", "price": 12.39, "isStartingPrice": true, "ticker": true }
+      ]
+    },
+    {
+      "name": "Chicken & Nuggets",
+      "items": [
+        { "name": "4-Piece Chicken Nuggets", "price": 2.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "10-Piece Chicken Nuggets", "price": 5.49, "isStartingPrice": true },
+        { "name": "Crispy Chicken Sandwich", "price": 2.99, "isStartingPrice": true },
+        { "name": "Spicy Chicken Sandwich", "price": 6.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Fries, Chili & Sides",
+      "items": [
+        { "name": "Small Chili", "price": 2.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Medium Hot & Crispy Fries", "price": 3.49, "isStartingPrice": true },
+        { "name": "Sour Cream and Chive Baked Potato", "price": 3.69, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Frosty & Drinks",
+      "items": [
+        { "name": "Jr. Frosty", "price": 1.79, "isStartingPrice": true, "bestValue": true },
+        { "name": "Medium Classic Chocolate Frosty", "price": 3.00, "isStartingPrice": true },
+        { "name": "Medium Fountain Drink", "price": 2.89, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

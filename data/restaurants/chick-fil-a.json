@@ -1,0 +1,89 @@
+{
+  "name": "Chick-fil-A",
+  "slug": "chick-fil-a",
+  "initials": "CF",
+  "color": "#e11d48",
+  "primaryCategory": "Chicken",
+  "categories": ["Chicken", "Fast Food", "Breakfast", "Salads"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US restaurant and Chick-fil-A app estimates",
+  "shortDescription": "Popular chicken chain known for pressure-cooked Chick-fil-A Chicken Sandwiches, Waffle Potato Fries, nuggets, and Chick-fil-A Sauce.",
+  "about": "Chick-fil-A focuses on classic and spicy chicken sandwiches, grilled nuggets, waffle fries, freshly prepared salads, and morning chicken biscuits. While the chain does not feature a dollar value menu, combo meals include a main entree, medium waffle fries, and a beverage, and larger catering trays scale for group events.",
+  "tips": [
+    "Combo meals save around $1.50 to $2.00 compared to ordering a chicken sandwich, waffle fries, and drink a la carte.",
+    "Join Chick-fil-A One in the mobile app to earn points toward free sandwiches, nuggets, and iced coffees.",
+    "Locations in airports, malls, and college campuses typically carry higher pricing and limited menus.",
+    "Confirm your exact meal subtotal in the Chick-fil-A app for your selected restaurant before ordering."
+  ],
+  "faqs": [
+    {
+      "q": "How much does a Chick-fil-A Chicken Sandwich Meal cost?",
+      "a": "A standalone Chick-fil-A Chicken Sandwich typically costs around $4.89 to $5.49, while adding medium waffle fries and a drink for the combo meal adds roughly $3.50 to $4.50."
+    },
+    {
+      "q": "What is the best value on the Chick-fil-A menu?",
+      "a": "Ordering the 8-count or 12-count Nuggets Meal or choosing the classic Chick-fil-A Chicken Sandwich Meal offers strong value, and grilled nuggets provide high protein per dollar."
+    },
+    {
+      "q": "Does Chick-fil-A offer delivery?",
+      "a": "Yes. Many locations offer Chick-fil-A Delivery through the brand's own app as well as DoorDash and Uber Eats, usually with a delivery menu markup."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Entrees",
+      "items": [
+        { "name": "Chick-fil-A Chicken Sandwich", "price": 4.89, "isStartingPrice": true, "bestValue": true },
+        { "name": "Spicy Chicken Sandwich", "price": 5.29, "isStartingPrice": true },
+        { "name": "Chick-fil-A Deluxe Sandwich", "price": 6.19, "isStartingPrice": true },
+        { "name": "Grilled Chicken Sandwich", "price": 6.29, "isStartingPrice": true },
+        { "name": "Chick-fil-A Nuggets (8-Count)", "price": 4.99, "isStartingPrice": true },
+        { "name": "Chick-fil-A Nuggets (12-Count)", "price": 7.69, "isStartingPrice": true },
+        { "name": "Chick-n-Strips (3-Count)", "price": 4.69, "isStartingPrice": true },
+        { "name": "Grilled Chicken Club Sandwich", "price": 7.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Meals",
+      "items": [
+        { "name": "Chick-fil-A Chicken Sandwich Meal", "price": 8.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Spicy Chicken Sandwich Meal", "price": 9.49, "isStartingPrice": true },
+        { "name": "Chick-fil-A Nuggets Meal (8-Count)", "price": 9.19, "isStartingPrice": true },
+        { "name": "Chick-fil-A Nuggets Meal (12-Count)", "price": 11.79, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Salads",
+      "items": [
+        { "name": "Market Salad", "price": 10.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Cobb Salad", "price": 10.69, "isStartingPrice": true },
+        { "name": "Spicy Southwest Salad", "price": 10.89, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Sides & Treats",
+      "items": [
+        { "name": "Waffle Potato Fries (Medium)", "price": 2.39, "isStartingPrice": true, "bestValue": true },
+        { "name": "Mac & Cheese (Medium)", "price": 4.29, "isStartingPrice": true },
+        { "name": "Chocolate Chunk Cookie", "price": 1.89, "isStartingPrice": true },
+        { "name": "Cookies & Cream Milkshake", "price": 4.89, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Breakfast & Drinks",
+      "items": [
+        { "name": "Chick-fil-A Chicken Biscuit", "price": 4.19, "isStartingPrice": true, "bestValue": true },
+        { "name": "Chick-n-Minis (4-Count)", "price": 4.89, "isStartingPrice": true },
+        { "name": "Sunjoy (Medium)", "price": 2.79, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Catering",
+      "items": [
+        { "name": "Chick-fil-A Nuggets Tray (Small, 64 pc)", "price": 42.50, "isStartingPrice": true, "bestValue": true },
+        { "name": "Chick-fil-A Nuggets Tray (Large, 200 pc)", "price": 115.00, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

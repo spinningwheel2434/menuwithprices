@@ -1,0 +1,153 @@
+{
+  "name": "Buffalo Wild Wings",
+  "slug": "buffalo-wild-wings",
+  "initials": "BW",
+  "color": "#d97706",
+  "primaryCategory": "Sports Bar",
+  "categories": ["Sports Bar", "Wings", "Burgers", "Casual Dining"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US in-store and online ordering listings",
+  "shortDescription": "Known for over 26 signature wing sauces and dry rubs, double-smashed burgers, and shareable game-day wing bundles.",
+  "about": "Buffalo Wild Wings offers 26+ signature sauces and dry seasonings spanning mild to extremely spicy, and its group wing bundles scale up to 40 wings for larger orders. The official menu spans bone-in traditional wings, boneless wings, Cauliflower Wings, hand-smashed double burgers, Beer Cheese Cheesesteaks, tenders, salads, and shareable pub appetizers.",
+  "tips": [
+    "Combo meals and wing-and-fries bundles usually work out cheaper per item than ordering wings and sides separately.",
+    "The Blazin' Rewards app and B-Dubs GO takeout menu regularly feature Tuesday BOGO traditional wings and Thursday boneless specials.",
+    "Prices at airport, stadium, and urban flagship locations typically run higher than standard suburban restaurants.",
+    "Call ahead or check your local store's online ordering page if you need an exact current price before placing a group order."
+  ],
+  "faqs": [
+    {
+      "q": "Does Buffalo Wild Wings offer delivery?",
+      "a": "Yes. Most US Buffalo Wild Wings locations offer delivery through their website and mobile app as well as third-party services like DoorDash and Uber Eats, though delivery app prices may include a markup."
+    },
+    {
+      "q": "How many sauces and dry seasonings does Buffalo Wild Wings offer?",
+      "a": "Buffalo Wild Wings features 26+ signature sauces and dry rubs, ranging from mild Sweet BBQ and Lemon Pepper to Wild and Blazin' Knockout."
+    },
+    {
+      "q": "What is the best value on the Buffalo Wild Wings menu?",
+      "a": "Boneless wings generally cost less per piece than traditional bone-in wings, and the Pick 6 Meal or 20-count wing bundles lower the per-person cost for groups."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Limited Time Only",
+      "items": [
+        { "name": "Pick 6 Meal for Two", "price": 19.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "20 Boneless Wings + Fries Bundle", "price": 21.29, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Wings",
+      "items": [
+        { "name": "Boneless Wings (6 pc)", "price": 8.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Traditional Wings (6 pc)", "price": 9.49, "isStartingPrice": true },
+        { "name": "Boneless Wings + Fries (6 pc)", "price": 11.49, "isStartingPrice": true },
+        { "name": "Traditional Wings + Fries (6 pc)", "price": 12.99, "isStartingPrice": true },
+        { "name": "Boneless Wings (10 pc)", "price": 13.49, "isStartingPrice": true },
+        { "name": "Cauliflower Wings", "price": 14.29, "isStartingPrice": true },
+        { "name": "Traditional Wings (10 pc)", "price": 15.49, "isStartingPrice": true },
+        { "name": "Boneless Wings + Fries (10 pc)", "price": 15.95, "isStartingPrice": true },
+        { "name": "Traditional Wings + Fries (10 pc)", "price": 18.95, "isStartingPrice": true },
+        { "name": "Boneless Wings (15 pc)", "price": 19.49, "isStartingPrice": true },
+        { "name": "Traditional Wings (15 pc)", "price": 21.29, "isStartingPrice": true },
+        { "name": "Traditional Wings (20 pc)", "price": 29.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Crispy Chicken Dippers",
+      "items": [
+        { "name": "Hand-Breaded Chicken Tenders (3 pc)", "price": 9.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Hand-Breaded Chicken Tenders (5 pc)", "price": 13.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Burgers",
+      "items": [
+        { "name": "All-American Cheeseburger", "price": 14.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Triple Bacon Cheeseburger", "price": 16.49, "isStartingPrice": true },
+        { "name": "Mushroom Swiss Burger", "price": 16.99, "isStartingPrice": true },
+        { "name": "Bacon Patty Melt", "price": 17.29, "isStartingPrice": true },
+        { "name": "Bacon Smashed Hatch Chili Burger", "price": 17.79, "isStartingPrice": true },
+        { "name": "Bacon Mac & Cheese Burger", "price": 18.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Appetizers",
+      "items": [
+        { "name": "Chips & Salsa", "price": 4.99, "isStartingPrice": false, "bestValue": true },
+        { "name": "Hatch Queso & Chips", "price": 7.49, "isStartingPrice": false },
+        { "name": "Mozzarella Sticks", "price": 8.99, "isStartingPrice": false },
+        { "name": "Fried Pickles", "price": 9.29, "isStartingPrice": false },
+        { "name": "Ultimate Nachos", "price": 12.99, "isStartingPrice": true },
+        { "name": "House Sampler", "price": 15.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Sides",
+      "items": [
+        { "name": "French Fries (Regular)", "price": 3.99, "isStartingPrice": false, "bestValue": true },
+        { "name": "Tater Tots (Regular)", "price": 4.29, "isStartingPrice": false },
+        { "name": "Beer-Battered Onion Rings", "price": 5.49, "isStartingPrice": false },
+        { "name": "Potato Wedges", "price": 4.79, "isStartingPrice": false }
+      ]
+    },
+    {
+      "name": "Salads",
+      "items": [
+        { "name": "Side Garden Salad", "price": 4.99, "isStartingPrice": false, "bestValue": true },
+        { "name": "Chicken Caesar Salad", "price": 13.49, "isStartingPrice": false },
+        { "name": "Buffalo Chicken Salad", "price": 13.99, "isStartingPrice": false }
+      ]
+    },
+    {
+      "name": "Sandwiches & Wraps",
+      "items": [
+        { "name": "Classic Chicken Wrap", "price": 11.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Nashville Hot Chicken Sandwich", "price": 13.49, "isStartingPrice": true },
+        { "name": "Southern Chicken Sandwich", "price": 13.49, "isStartingPrice": true },
+        { "name": "Buffalo Ranch Chicken Sandwich", "price": 13.99, "isStartingPrice": true },
+        { "name": "Beer Cheese Cheesesteak", "price": 15.99, "isStartingPrice": true },
+        { "name": "Beer Cheese Chicken Cheesesteak", "price": 15.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Kids",
+      "items": [
+        { "name": "Kids Cheeseburger", "price": 6.99, "isStartingPrice": false, "bestValue": true },
+        { "name": "Kids Boneless Wings (5 pc)", "price": 7.49, "isStartingPrice": false },
+        { "name": "Kids Hand-Breaded Tenders (2 pc)", "price": 7.49, "isStartingPrice": false }
+      ]
+    },
+    {
+      "name": "Drinks",
+      "items": [
+        { "name": "Fountain Soft Drink", "price": 3.49, "isStartingPrice": false, "bestValue": true },
+        { "name": "Fresh Brewed Iced Tea", "price": 3.49, "isStartingPrice": false },
+        { "name": "Wild Strawberry Lemonade", "price": 4.49, "isStartingPrice": false }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        { "name": "Chocolate Fudge Cake", "price": 6.99, "isStartingPrice": false, "bestValue": true },
+        { "name": "New York Style Cheesecake", "price": 7.29, "isStartingPrice": false }
+      ]
+    },
+    {
+      "name": "Side Sauces",
+      "items": [
+        { "name": "Extra Ranch or Bleu Cheese Cup", "price": 0.60, "isStartingPrice": true, "bestValue": true },
+        { "name": "Signature Wing Sauce Cup (2 oz)", "price": 0.99, "isStartingPrice": false }
+      ]
+    },
+    {
+      "name": "Catering",
+      "items": [
+        { "name": "Wing Party Bundle (20 Boneless + 20 Traditional)", "price": 45.00, "isStartingPrice": true, "bestValue": true },
+        { "name": "Large Game-Day Wing Pack (50 Wings)", "price": 54.99, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

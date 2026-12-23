@@ -1,0 +1,91 @@
+{
+  "name": "Taco Bell",
+  "slug": "taco-bell",
+  "initials": "TB",
+  "color": "#7c3aed",
+  "primaryCategory": "Mexican",
+  "categories": ["Mexican", "Tacos", "Fast Food", "Tex-Mex", "Breakfast"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US restaurant and app ordering estimates",
+  "shortDescription": "Drive-thru Mexican-inspired chain famous for the Crunchwrap Supreme, Baja Blast, Luxe Boxes, and Luxe Value Menu.",
+  "about": "Taco Bell focuses on customizable tacos, burritos, quesadillas, and specialty items like the Crunchwrap Supreme and Mexican Pizza alongside its Luxe Value Menu ($3 or less). Most individual franchise locations set their own prices, while the Classic ($5), Supreme ($7), and Discovery ($9) Luxe Boxes inside the Taco Bell app offer substantial bundle savings.",
+  "tips": [
+    "Luxe Boxes ($5 Classic, $7 Supreme, and $9 Discovery) in the Taco Bell app are usually much cheaper than ordering items separately.",
+    "Check the Luxe Value Menu for $1.39 to $2.29 tacos, Crunchwrap Dippers, and burritos if you want a low-cost meal.",
+    "Locations inside airports, universities, and urban centers generally carry higher menu prices than suburban drive-thrus.",
+    "Confirm local pricing in the Taco Bell app before ordering, as franchise price tiers differ widely by zip code."
+  ],
+  "faqs": [
+    {
+      "q": "How much is a Crunchwrap Supreme at Taco Bell?",
+      "a": "A standalone Crunchwrap Supreme typically costs around $6.99 in most US markets, while a Crunchwrap Supreme Combo runs from $8.99 to $13.89 depending on location."
+    },
+    {
+      "q": "Does Taco Bell offer delivery?",
+      "a": "Yes. Taco Bell delivers via its own mobile app as well as DoorDash, Uber Eats, and Grubhub, though delivery pricing and fees vary by store."
+    },
+    {
+      "q": "Can you customize Taco Bell items for vegetarian diets?",
+      "a": "Yes. Taco Bell lets you swap meat for black beans or refried beans on almost any menu item and carries dedicated veggie options like the Spicy Potato Soft Taco."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Luxe Value Menu ($3 or Less)",
+      "items": [
+        { "name": "Cheesy Roll Up", "price": 1.39, "isStartingPrice": true, "bestValue": true },
+        { "name": "Spicy Potato Soft Taco", "price": 1.39, "isStartingPrice": true },
+        { "name": "Cheesy Bean & Rice Burrito", "price": 1.59, "isStartingPrice": true },
+        { "name": "Crunchwrap Dipper", "price": 1.79, "isStartingPrice": true },
+        { "name": "Chicken Crunchadilla", "price": 1.99, "isStartingPrice": true },
+        { "name": "Crispy Chicken Rollup", "price": 2.29, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Tacos",
+      "items": [
+        { "name": "Crunchy Taco", "price": 1.89, "isStartingPrice": true, "bestValue": true },
+        { "name": "Soft Taco", "price": 1.89, "isStartingPrice": true },
+        { "name": "Doritos Locos Tacos", "price": 2.79, "isStartingPrice": true },
+        { "name": "Chalupa Supreme", "price": 5.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Specialties & Burritos",
+      "items": [
+        { "name": "Bean Burrito", "price": 2.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Beefy 5-Layer Burrito", "price": 5.29, "isStartingPrice": true },
+        { "name": "Mexican Pizza", "price": 6.49, "isStartingPrice": true },
+        { "name": "Chicken Quesadilla", "price": 6.99, "isStartingPrice": true },
+        { "name": "Crunchwrap Supreme", "price": 6.99, "isStartingPrice": false, "ticker": true }
+      ]
+    },
+    {
+      "name": "Combos & Luxe Boxes",
+      "items": [
+        { "name": "Classic Luxe Box", "price": 5.00, "isStartingPrice": true, "bestValue": true },
+        { "name": "Supreme Luxe Box", "price": 7.00, "isStartingPrice": true },
+        { "name": "Discovery Luxe Box", "price": 9.00, "isStartingPrice": true },
+        { "name": "Crunchwrap Supreme Combo", "price": 8.99, "isStartingPrice": true },
+        { "name": "Taco & Burrito Cravings Pack", "price": 19.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Sides & Sweets",
+      "items": [
+        { "name": "Cinnamon Twists", "price": 1.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Cheesy Fiesta Potatoes", "price": 2.79, "isStartingPrice": true },
+        { "name": "Chips and Nacho Cheese Sauce", "price": 2.59, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Drinks",
+      "items": [
+        { "name": "Medium Mountain Dew Baja Blast", "price": 2.79, "isStartingPrice": true, "bestValue": true },
+        { "name": "Large Mountain Dew Baja Blast", "price": 3.19, "isStartingPrice": true },
+        { "name": "Regular Baja Blast Freeze", "price": 3.69, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

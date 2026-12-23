@@ -1,0 +1,69 @@
+{
+  "name": "Larry's Giant Subs",
+  "slug": "larrys-giant-subs",
+  "initials": "LS",
+  "color": "#0d9488",
+  "primaryCategory": "Sandwiches",
+  "categories": ["Sandwiches", "Deli", "Salads", "Soup & Bread"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "US delivery platform and shop listing estimates",
+  "shortDescription": "Southeast submarine sandwich chain known for generously stacked hot and cold deli subs, Reubens, Cubans, and gourmet soups.",
+  "about": "Larry's Giant Subs builds hot and cold submarine sandwiches on fresh-baked bread, featuring classics like the Ultimate Sub, Philly Cheesesteak, pressed Cuban, and Reuben alongside tossed salads and hot soups. Price estimates below reflect US delivery platform listings, so counter prices at local Florida and Southeast shops may be slightly lower.",
+  "tips": [
+    "Ordering directly at the deli counter avoids third-party delivery service fees and menu markups.",
+    "Larger 12-inch or Giant subs can easily be split into two meals for better value per ounce.",
+    "Kids meals include a sub or hot dog with a side and drink at a lower price point.",
+    "Call your nearest Larry's Giant Subs shop for daily soup selections and current in-store pricing."
+  ],
+  "faqs": [
+    {
+      "q": "How much does an 8-inch sub cost at Larry's Giant Subs?",
+      "a": "On US delivery menus, most 8-inch hot and cold subs range from $13.79 to $16.55 depending on meats and toppings."
+    },
+    {
+      "q": "What is on the Ultimate Sub at Larry's Giant Subs?",
+      "a": "The Ultimate Sub layers roast beef, turkey breast, ham, and provolone cheese with deli toppings and Larry's signature seasoning."
+    },
+    {
+      "q": "Does Larry's Giant Subs offer catering?",
+      "a": "Yes. Most locations prepare party sub platters and boxed lunches for office meetings and events."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Cold & Hot Subs (8-Inch)",
+      "items": [
+        { "name": "Turkey Breast Sub (8-Inch)", "price": 13.79, "isStartingPrice": true, "bestValue": true },
+        { "name": "Meatball Sub (8-Inch)", "price": 14.20, "isStartingPrice": true },
+        { "name": "Italian Big One Sub (8-Inch)", "price": 15.17, "isStartingPrice": true },
+        { "name": "The Animal Sub (8-Inch)", "price": 15.17, "isStartingPrice": true },
+        { "name": "Pressed Cuban Sub (8-Inch)", "price": 15.17, "isStartingPrice": true },
+        { "name": "The Ultimate Sub (8-Inch)", "price": 15.58, "isStartingPrice": true },
+        { "name": "New York Reuben Sub (8-Inch)", "price": 16.55, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Salads & Soups",
+      "items": [
+        { "name": "Gourmet Soup Bowl", "price": 8.09, "isStartingPrice": true, "bestValue": true },
+        { "name": "Garden Salad", "price": 12.41, "isStartingPrice": true },
+        { "name": "Greek Salad", "price": 13.99, "isStartingPrice": true },
+        { "name": "Antipasto Salad", "price": 15.58, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Kids Meals & Sides",
+      "items": [
+        { "name": "Bag of Deli Chips", "price": 2.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Kids Sub or Hot Dog Meal", "price": 6.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Catering",
+      "items": [
+        { "name": "Party Sub Tray (Serves 8–10)", "price": 59.99, "isStartingPrice": true, "bestValue": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "name": "KFC",
+  "slug": "kfc",
+  "initials": "KF",
+  "color": "#b91c1c",
+  "primaryCategory": "Chicken",
+  "categories": ["Chicken", "Fast Food", "Southern & Soul Food"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US restaurant and pickup order estimates",
+  "shortDescription": "Fried chicken chain famous for Original Recipe and Extra Crispy buckets, Famous Bowls, tenders, and buttermilk biscuits.",
+  "about": "KFC serves bone-in fried chicken buckets, crispy tenders, chicken sandwiches, and comfort-food sides like mashed potatoes, coleslaw, mac and cheese, and biscuits. Family bucket meals bundle large chicken counts with sides for group dinners, while $5 to $7 Taste of KFC boxes target solo diners.",
+  "tips": [
+    "Taste of KFC value deals and $7 Fill Up boxes offer much better value than ordering individual chicken pieces and sides.",
+    "Ordering an 8-piece or 12-piece Family Meal lowers the per-person cost for groups compared with single combo boxes.",
+    "Suburban standalone KFC stores generally cost less than urban express or mall food-court counters.",
+    "Check KFC.com or the KFC app for your specific zip code to confirm exact bucket and combo prices."
+  ],
+  "faqs": [
+    {
+      "q": "How much is an 8-piece bucket meal at KFC?",
+      "a": "An 8-piece chicken bucket meal with two large sides and four biscuits typically costs between $24.99 and $31.99 depending on the US market."
+    },
+    {
+      "q": "How much is a KFC Famous Bowl?",
+      "a": "A KFC Famous Bowl generally costs $5.99 to $6.49 standalone, or $6.00 to $8.50 as a combo with a drink."
+    },
+    {
+      "q": "Does KFC offer delivery?",
+      "a": "Yes. KFC delivers through its official app and website as well as DoorDash, Uber Eats, and Grubhub, with delivery markups varying by store."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Bowls & Sandwiches",
+      "items": [
+        { "name": "KFC Famous Bowl", "price": 5.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "KFC Famous Bowl Combo", "price": 7.49, "isStartingPrice": true },
+        { "name": "Classic Chicken Sandwich", "price": 5.49, "isStartingPrice": true },
+        { "name": "Spicy Chicken Sandwich", "price": 5.49, "isStartingPrice": true },
+        { "name": "Chicken Sandwich Combo", "price": 8.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Tenders & Box Meals",
+      "items": [
+        { "name": "3-Piece Tenders Combo", "price": 8.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "4-Piece Tenders Combo", "price": 10.49, "isStartingPrice": true },
+        { "name": "2-Piece Chicken Combo", "price": 9.79, "isStartingPrice": true },
+        { "name": "3-Piece Chicken Combo", "price": 11.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Family Buckets",
+      "items": [
+        { "name": "8-Piece Chicken Only Bucket", "price": 21.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "8-Piece Chicken Bucket Meal", "price": 26.99, "isStartingPrice": true },
+        { "name": "12-Piece Chicken Bucket Meal", "price": 36.99, "isStartingPrice": true },
+        { "name": "16-Piece Chicken Bucket Meal", "price": 45.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Sides & Biscuits",
+      "items": [
+        { "name": "Buttermilk Biscuit (1 pc)", "price": 1.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Mashed Potatoes & Gravy (Individual)", "price": 3.29, "isStartingPrice": true },
+        { "name": "Mac & Cheese (Individual)", "price": 3.49, "isStartingPrice": true },
+        { "name": "Coleslaw (Individual)", "price": 3.29, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Catering",
+      "items": [
+        { "name": "24-Piece Fried Chicken Catering Pack", "price": 49.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "48-Piece Fried Chicken Catering Pack", "price": 94.99, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

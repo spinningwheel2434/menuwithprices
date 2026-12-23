@@ -1,0 +1,68 @@
+{
+  "name": "Kung Fu Tea",
+  "slug": "kung-fu-tea",
+  "initials": "KF",
+  "color": "#111827",
+  "primaryCategory": "Bubble Tea",
+  "categories": ["Bubble Tea", "Coffee", "Desserts", "Smoothie & Juice"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "US delivery platform and cafe estimates",
+  "shortDescription": "Nationwide bubble tea brand serving brewed milk teas, fruit punches, slushes, Wow boba drinks, and TKK fried chicken.",
+  "about": "Kung Fu Tea brews fresh loose-leaf milk teas, green teas, fruit slushes, and brown sugar Wow series boba drinks, with select stores also serving TKK Fried Chicken snacks. Prices shown below come primarily from US delivery listings, so walk-in cafe menu boards are often $1 or so cheaper per drink.",
+  "tips": [
+    "Ordering in-store or through the Kung Fu Tea app avoids third-party delivery app markups on boba drinks.",
+    "Classic Milk Tea or Kung Fu Green Tea starts lower than Wow brown-sugar or Snow Cream specialty drinks.",
+    "Remember that boba pearls, pudding, and milk cap toppings typically add $0.75 to $1.25 each.",
+    "Verify prices at your local Kung Fu Tea shop, as coastal metro cafes tend to charge more than suburban locations."
+  ],
+  "faqs": [
+    {
+      "q": "How much is a boba tea at Kung Fu Tea?",
+      "a": "Classic Milk Teas and Green Teas typically cost $5.25 to $7.79, while Wow brown-sugar boba drinks range from $5.65 to $7.40 and fruit slushes run up to $8.69."
+    },
+    {
+      "q": "Are boba pearls included in the base drink price?",
+      "a": "At many locations, classic boba or bubbles are an add-on topping (roughly $0.75 to $1.00), though certain Wow Series drinks include brown sugar boba."
+    },
+    {
+      "q": "Does Kung Fu Tea serve food?",
+      "a": "Many Kung Fu Tea locations partner with TKK Fried Chicken to serve crispy chicken wings, nuggets, and tenders alongside bubble tea."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Classic Milk Teas & Brewed Teas",
+      "items": [
+        { "name": "Kung Fu Green Tea (Regular)", "price": 5.55, "isStartingPrice": true, "bestValue": true },
+        { "name": "Kung Fu Milk Tea (Regular)", "price": 5.95, "isStartingPrice": true },
+        { "name": "Oolong Milk Tea (Regular)", "price": 5.95, "isStartingPrice": true },
+        { "name": "Thai Milk Tea (Regular)", "price": 6.45, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Wow Series & Specialty Drinks",
+      "items": [
+        { "name": "Brown Sugar Wow Milk (Regular)", "price": 6.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Cocoa Cream Wow (Regular)", "price": 7.40, "isStartingPrice": true },
+        { "name": "Oreo Wow (Regular)", "price": 7.40, "isStartingPrice": true },
+        { "name": "Matcha Red Bean Snow Cream", "price": 11.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Slush & Punch Series",
+      "items": [
+        { "name": "Mango Slush (Regular)", "price": 7.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Taro Slush (Regular)", "price": 8.29, "isStartingPrice": true },
+        { "name": "Passion Fruit Slush (Regular)", "price": 8.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "TKK Chicken Add-Ons",
+      "items": [
+        { "name": "TKK Crispy Chicken Tenders", "price": 8.79, "isStartingPrice": true, "bestValue": true },
+        { "name": "TKK Chicken Wings & Nuggets", "price": 8.79, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

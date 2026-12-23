@@ -1,0 +1,61 @@
+{
+  "name": "Carvel Ice Cream",
+  "slug": "carvel-ice-cream",
+  "initials": "CA",
+  "color": "#0ea5e9",
+  "primaryCategory": "Ice Cream",
+  "categories": ["Ice Cream", "Desserts"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "delivery and local shop listing estimates",
+  "shortDescription": "Classic ice cream parlor famous for freshly churned soft serve, Carvel Crunchies, Sundae Dashers, and Fudgie the Whale cakes.",
+  "about": "Carvel Ice Cream is known for soft-serve cones, Flying Saucer ice cream sandwiches, Sundae Dashers, and signature celebration cakes layered with chocolate Crunchies like Fudgie the Whale and Cookie Puss. The price estimates below are drawn primarily from US delivery platform listings, so in-shop counter prices may run slightly lower.",
+  "tips": [
+    "Buying in person at a local Carvel shop rather than through a delivery app usually avoids 10% to 20% platform markups.",
+    "Wednesdays at participating Carvel scoop shops often feature BOGO Classic Soft Serve Sundaes.",
+    "Small cups and Bonnet cones offer the best value if you just want soft serve without heavy add-ons.",
+    "Call your neighborhood Carvel shop ahead for custom ice cream cake sizing and current counter pricing."
+  ],
+  "faqs": [
+    {
+      "q": "How much does a Carvel ice cream cake cost?",
+      "a": "Standard round Carvel ice cream cakes serving 10 to 16 typically cost $32.99 to $42.99, while Fudgie the Whale and sheet cakes run $39.99 to $55.99."
+    },
+    {
+      "q": "What are Carvel Crunchies?",
+      "a": "Carvel Crunchies are chocolate cookie crumbs coated in chocolate fudge, layered inside Carvel cakes and added to Sundae Dashers and Carvelanches."
+    },
+    {
+      "q": "Does Carvel offer delivery?",
+      "a": "Yes. Most Carvel locations offer delivery through DoorDash, Uber Eats, and Postmates, though delivery listings often cost more than in-store counter rates."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Soft Serve & Cones",
+      "items": [
+        { "name": "Bonnet Cone", "price": 4.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Classic Soft Serve Cup (Small)", "price": 4.69, "isStartingPrice": true },
+        { "name": "Classic Soft Serve Cup (Medium)", "price": 5.75, "isStartingPrice": true },
+        { "name": "Classic Soft Serve Cup (Large)", "price": 6.75, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Sundaes & Carvelanches",
+      "items": [
+        { "name": "Carvel Crunchies Sundae Dasher", "price": 8.39, "isStartingPrice": true, "bestValue": true },
+        { "name": "Reese's Peanut Butter Sundae Dasher", "price": 8.99, "isStartingPrice": true },
+        { "name": "Build Your Own Carvelanche", "price": 8.79, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Ice Cream Cakes & Novelties",
+      "items": [
+        { "name": "Flying Saucer Sandwich (Single)", "price": 3.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Small Round Carvel Ice Cream Cake", "price": 32.99, "isStartingPrice": true },
+        { "name": "Fudgie the Whale Ice Cream Cake", "price": 39.99, "isStartingPrice": true },
+        { "name": "Large Sheet Ice Cream Cake", "price": 45.99, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

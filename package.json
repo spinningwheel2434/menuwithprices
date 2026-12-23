@@ -1,0 +1,14 @@
+{
+  "name": "menu-with-prices",
+  "version": "1.0.0",
+  "description": "Independent US restaurant menu price guide — real menus, real price estimates, dated and organized by cuisine.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "validate": "node scripts/validate-data.js",
+    "start": "node server.js",
+    "dev": "node scripts/build.js && node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

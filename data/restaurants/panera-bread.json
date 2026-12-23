@@ -1,0 +1,80 @@
+{
+  "name": "Panera Bread",
+  "slug": "panera-bread",
+  "initials": "PB",
+  "color": "#65a30d",
+  "primaryCategory": "Fast Casual",
+  "categories": ["Fast Casual", "Bakery", "Soup & Bread", "Sandwiches", "Salads", "Breakfast"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US cafe and online ordering estimates",
+  "shortDescription": "Bakery-cafe chain known for Broccoli Cheddar Soup in bread bowls, You Pick Two combos, salads, and fresh bagels.",
+  "about": "Panera Bread serves warm sandwiches, chopped salads, simmering soups, mac and cheese, and artisan bakery items from morning breakfast through dinner. Its You Pick Two pairing lets guests combine half portions of soup, salad, and sandwiches, while Unlimited Sip Club memberships cover daily coffee and tea.",
+  "tips": [
+    "Choose Value Duets or You Pick Two combos when you want both a soup and a half sandwich for less than two full entrees.",
+    "Unlimited Sip Club ($14.99/month) saves noticeably if you visit several times a week for coffee, iced tea, or lemonade.",
+    "Bakery-cafes in downtown business districts and airports often charge $1 to $2 more per entree than suburban cafes.",
+    "Check your local Panera bakery-cafe in the app before ordering, as regional menu tiers vary."
+  ],
+  "faqs": [
+    {
+      "q": "How much is Broccoli Cheddar Soup at Panera Bread?",
+      "a": "A cup of Broccoli Cheddar Soup typically costs $5.29 to $5.99, a bowl runs $6.49 to $7.29, and a sourdough bread bowl averages $7.99 to $8.99."
+    },
+    {
+      "q": "How does Panera's You Pick Two work?",
+      "a": "You Pick Two lets you pair any two half-sized items (sandwich, salad, soup, or mac and cheese) with a side of baguette, chips, or an apple."
+    },
+    {
+      "q": "Does Panera Bread offer catering?",
+      "a": "Yes. Panera offers Sandwich Box Lunches, Salad Bundles, Bagel Packs, and Soup Group Bowls for office and group catering."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Soups & Mac",
+      "items": [
+        { "name": "Broccoli Cheddar Soup (Cup)", "price": 5.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Broccoli Cheddar Soup (Bowl)", "price": 6.69, "isStartingPrice": true },
+        { "name": "Homestyle Chicken Noodle Soup (Bowl)", "price": 6.69, "isStartingPrice": true },
+        { "name": "Broccoli Cheddar Soup in a Bread Bowl", "price": 8.29, "isStartingPrice": true },
+        { "name": "Vermont White Cheddar Mac & Cheese (Small)", "price": 7.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Sandwiches & Melts",
+      "items": [
+        { "name": "You Pick Two Combo", "price": 10.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Grilled Cheese Sandwich (Whole)", "price": 8.49, "isStartingPrice": true },
+        { "name": "Bacon Turkey Bravo Sandwich (Whole)", "price": 10.49, "isStartingPrice": true },
+        { "name": "Chipotle Chicken Avocado Melt (Whole)", "price": 10.79, "isStartingPrice": true },
+        { "name": "Toasted Frontega Chicken (Whole)", "price": 10.79, "isStartingPrice": true },
+        { "name": "Toasted Steak & White Cheddar (Whole)", "price": 12.29, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Salads",
+      "items": [
+        { "name": "Caesar Salad (Whole)", "price": 8.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Fuji Apple Salad with Chicken (Whole)", "price": 11.49, "isStartingPrice": true },
+        { "name": "Green Goddess Cobb Salad with Chicken (Whole)", "price": 11.79, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Bakery & Breakfast",
+      "items": [
+        { "name": "Single Bagel", "price": 2.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Cinnamon Roll", "price": 3.99, "isStartingPrice": true },
+        { "name": "Bacon, Egg & Cheese on Asiago Bagel", "price": 6.79, "isStartingPrice": true },
+        { "name": "Baker's Dozen Bagels (13 pc + 2 Tubs)", "price": 17.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Catering",
+      "items": [
+        { "name": "Sandwich Boxed Lunch (Per Person)", "price": 14.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Group Soup Container (Serves 4)", "price": 24.99, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

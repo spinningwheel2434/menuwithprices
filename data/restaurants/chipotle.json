@@ -1,0 +1,82 @@
+{
+  "name": "Chipotle",
+  "slug": "chipotle",
+  "initials": "CM",
+  "color": "#991b1b",
+  "primaryCategory": "Mexican",
+  "categories": ["Mexican", "Fast Casual", "Salads", "Gluten-Free Friendly", "Vegetarian & Vegan"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US in-store and digital pickup estimates",
+  "shortDescription": "Fast-casual Mexican grill known for customizable burrito bowls, burritos, tacos, and guacamole made fresh daily.",
+  "about": "Chipotle builds burritos, burrito bowls, quesadillas, salads, and tacos to order with your choice of rice, beans, salsa, and grilled proteins. Most toppings like fajita veggies, corn salsa, and cheese are included at no extra cost, while guacamole and queso blanco carry an add-on charge.",
+  "tips": [
+    "Ordering a Burrito Bowl with a tortilla on the side gives you the same ingredients as a burrito with easier portion control.",
+    "Veggie bowls and burritos include guacamole at no extra charge, unlike chicken or steak entrees.",
+    "Third-party delivery apps often mark up Chipotle bowl prices by 15% to 25% compared with in-store pickup.",
+    "Prices vary between suburban and downtown metro stores, so confirm your nearest restaurant in the Chipotle app."
+  ],
+  "faqs": [
+    {
+      "q": "How much does a Chipotle Chicken Bowl cost?",
+      "a": "Across most US markets, a Chicken Burrito Bowl or Burrito costs between $9.35 and $10.85 before add-ons like guacamole or queso."
+    },
+    {
+      "q": "Does guacamole cost extra at Chipotle?",
+      "a": "Yes, guacamole is an extra $2.75 to $3.25 on meat entrees, though it is included free with Veggie bowls, burritos, and tacos."
+    },
+    {
+      "q": "Does Chipotle offer catering?",
+      "a": "Yes. Chipotle offers Build Your Own catering spreads and Burritos by the Box starting at 10 people or more."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Burritos & Bowls",
+      "items": [
+        { "name": "Chicken Burrito Bowl", "price": 9.70, "isStartingPrice": true, "bestValue": true },
+        { "name": "Veggie Burrito Bowl (Includes Guacamole)", "price": 9.70, "isStartingPrice": true },
+        { "name": "Chicken Burrito", "price": 9.70, "isStartingPrice": true },
+        { "name": "Sofritas Burrito Bowl", "price": 9.70, "isStartingPrice": true },
+        { "name": "Carnitas Burrito Bowl", "price": 10.45, "isStartingPrice": true },
+        { "name": "Barbacoa Burrito Bowl", "price": 11.80, "isStartingPrice": true },
+        { "name": "Steak Burrito Bowl", "price": 11.80, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Tacos & Quesadillas",
+      "items": [
+        { "name": "Chicken Tacos (3 pc)", "price": 9.70, "isStartingPrice": true, "bestValue": true },
+        { "name": "Chicken Quesadilla (Digital Only)", "price": 11.85, "isStartingPrice": true },
+        { "name": "Carnitas Quesadilla (Digital Only)", "price": 12.45, "isStartingPrice": true },
+        { "name": "Steak Quesadilla (Digital Only)", "price": 13.25, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Sides & Extras",
+      "items": [
+        { "name": "Chips", "price": 2.15, "isStartingPrice": true, "bestValue": true },
+        { "name": "Side of Queso Blanco", "price": 2.65, "isStartingPrice": true },
+        { "name": "Chips & Fresh Tomato Salsa", "price": 2.75, "isStartingPrice": true },
+        { "name": "Side of Guacamole", "price": 2.95, "isStartingPrice": true },
+        { "name": "Chips & Queso Blanco", "price": 4.85, "isStartingPrice": true },
+        { "name": "Chips & Guacamole", "price": 4.95, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Kids & Drinks",
+      "items": [
+        { "name": "Kid's Build Your Own Taco Meal", "price": 5.75, "isStartingPrice": true, "bestValue": true },
+        { "name": "Regular Fountain Drink", "price": 3.15, "isStartingPrice": true },
+        { "name": "Tractor Organic Agua Fresca", "price": 3.75, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Catering",
+      "items": [
+        { "name": "Build Your Own Single (Per Person, 10 Min)", "price": 11.50, "isStartingPrice": true, "bestValue": true },
+        { "name": "Burritos by the Box (Per Person, 6 Min)", "price": 12.25, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

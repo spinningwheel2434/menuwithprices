@@ -1,0 +1,80 @@
+{
+  "name": "Domino's",
+  "slug": "dominos",
+  "initials": "DS",
+  "color": "#1d4ed8",
+  "primaryCategory": "Pizza",
+  "categories": ["Pizza", "Italian", "Chicken", "Fast Food"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "US delivery and carryout store listings",
+  "shortDescription": "National pizza delivery chain known for Mix & Match deals, Hand Tossed and Handmade Pan pies, and Stuffed Cheesy Bread.",
+  "about": "Domino's offers build-your-own and specialty pizzas across multiple crusts alongside oven-baked sandwiches, pasta bowls, boneless chicken, and desserts. While full menu prices can run higher for single pies, national carryout specials and the Mix & Match bundle significantly lower the cost per item.",
+  "tips": [
+    "Always check the national Mix & Match Deal or Weeklong Carryout Deal before paying standard menu prices for a single pizza.",
+    "Picking up your order as carryout avoids both the delivery fee and driver tip.",
+    "Ordering via the Domino's website or app unlocks digital coupons that are rarely advertised on printed flyers.",
+    "Franchise pricing varies by city and state — confirm the final subtotal in your local store's cart."
+  ],
+  "faqs": [
+    {
+      "q": "How much is a Medium 1-Topping Pizza at Domino's?",
+      "a": "Regular menu pricing ranges from $11.99 to $15.99, though the national Mix & Match deal lets you bundle two or more medium 2-topping pizzas or sides for around $6.99 to $7.99 each."
+    },
+    {
+      "q": "Does Domino's deliver late at night?",
+      "a": "Many Domino's stores stay open until midnight or 1:00 AM on weekends, though exact delivery hours depend on each franchise location."
+    },
+    {
+      "q": "Are breadsticks included with Domino's pasta or meals?",
+      "a": "Individual breadstick pieces or side portions are sometimes included with select combo or pasta promotions, while full 8-piece Parmesan Bread Twists are sold as a separate side."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "National Deals & Sides",
+      "items": [
+        { "name": "Breadsticks (1 piece)", "price": 0, "priceDisplay": "included in order", "isStartingPrice": false, "ticker": true },
+        { "name": "Mix & Match Deal (Per Item, 2+ Min)", "price": 6.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Carryout Deal (Large 1-Topping Pizza)", "price": 7.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Pizzas",
+      "items": [
+        { "name": "Medium 1-Topping Hand Tossed Pizza", "price": 11.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Medium Handmade Pan Pizza", "price": 13.99, "isStartingPrice": true },
+        { "name": "Large 1-Topping Hand Tossed Pizza", "price": 14.99, "isStartingPrice": true },
+        { "name": "Large ExtravaganZZa Specialty Pizza", "price": 19.99, "isStartingPrice": true },
+        { "name": "Large MeatZZa Specialty Pizza", "price": 19.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Breads & Chicken",
+      "items": [
+        { "name": "Parmesan Bread Bites (16 pc)", "price": 5.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Parmesan Bread Twists (8 pc)", "price": 7.49, "isStartingPrice": true },
+        { "name": "Stuffed Cheesy Bread", "price": 8.49, "isStartingPrice": true },
+        { "name": "Boneless Chicken (8 pc)", "price": 9.99, "isStartingPrice": true },
+        { "name": "Plain Chicken Wings (8 pc)", "price": 10.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Pasta & Sandwiches",
+      "items": [
+        { "name": "Chicken Alfredo Pasta", "price": 8.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Italian Sausage Marinara Pasta", "price": 8.99, "isStartingPrice": true },
+        { "name": "Philly Cheese Steak Oven Baked Sandwich", "price": 8.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Desserts & Drinks",
+      "items": [
+        { "name": "Cinnamon Bread Twists (8 pc)", "price": 7.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Chocolate Lava Crunch Cakes (3 pc)", "price": 7.99, "isStartingPrice": true },
+        { "name": "Marbled Cookie Brownie", "price": 8.49, "isStartingPrice": true },
+        { "name": "2-Liter Coca-Cola", "price": 3.99, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

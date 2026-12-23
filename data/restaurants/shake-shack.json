@@ -1,0 +1,72 @@
+{
+  "name": "Shake Shack",
+  "slug": "shake-shack",
+  "initials": "SS",
+  "color": "#16a34a",
+  "primaryCategory": "Burgers",
+  "categories": ["Burgers", "Craft Burgers", "Fast Casual", "Desserts"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US Shack and mobile app estimates",
+  "shortDescription": "Modern roadside burger stand known for Angus beef ShackBurgers, crinkle-cut fries, Chicken Shack, and frozen custard shakes.",
+  "about": "Shake Shack serves smashed Angus beef burgers on potato rolls, crispy chicken sandwiches, crinkle-cut fries, flat-top hot dogs, and hand-spun frozen custard shakes. Prices reflect its fast-casual positioning and vary between urban flagships, airports, and suburban locations.",
+  "tips": [
+    "Ordering a Single ShackBurger with standard Crinkle-Cut Fries keeps your meal lower than double-patty specialty burgers and cheese fries.",
+    "Check the Shake Shack app for occasional BOGO burger or free shake promotions.",
+    "Airport, stadium, and Manhattan locations generally run 15% to 25% higher than suburban Shacks.",
+    "Always verify local store pricing in the Shake Shack app or online menu before ordering."
+  ],
+  "faqs": [
+    {
+      "q": "How much does a ShackBurger cost?",
+      "a": "A Single ShackBurger typically runs $5.29 to $6.50 across US markets, while a Double ShackBurger averages $8.50 to $9.50."
+    },
+    {
+      "q": "Does Shake Shack have vegetarian burgers?",
+      "a": "Yes. The 'Shroom Burger features a crisp-fried portobello mushroom filled with melted muenster and cheddar cheese."
+    },
+    {
+      "q": "Does Shake Shack offer delivery?",
+      "a": "Yes. Shake Shack delivers through its own app as well as DoorDash, Uber Eats, and Grubhub, with delivery markups applying on third-party platforms."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Burgers",
+      "items": [
+        { "name": "Single Hamburger", "price": 5.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Single ShackBurger", "price": 6.29, "isStartingPrice": true },
+        { "name": "Double ShackBurger", "price": 9.29, "isStartingPrice": true },
+        { "name": "Single SmokeShack", "price": 7.49, "isStartingPrice": true },
+        { "name": "Shack Stack (Burger + 'Shroom Burger)", "price": 11.99, "isStartingPrice": true },
+        { "name": "'Shroom Burger (Vegetarian)", "price": 7.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Chicken & Flat-Top Dogs",
+      "items": [
+        { "name": "Beef Hot Dog", "price": 4.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Chicken Shack", "price": 8.79, "isStartingPrice": true },
+        { "name": "Chicken Bites (6-Piece)", "price": 5.99, "isStartingPrice": true },
+        { "name": "Chicken Bites (10-Piece)", "price": 8.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Fries & Sides",
+      "items": [
+        { "name": "Crinkle Cut Fries", "price": 3.89, "isStartingPrice": true, "bestValue": true },
+        { "name": "Cheese Fries", "price": 4.89, "isStartingPrice": true },
+        { "name": "Bacon Cheese Fries", "price": 6.29, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Shakes & Drinks",
+      "items": [
+        { "name": "Fountain Soda (Regular)", "price": 3.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Fifty/Fifty Lemonade Iced Tea", "price": 3.99, "isStartingPrice": true },
+        { "name": "Classic Hand-Spun Shake", "price": 6.49, "isStartingPrice": true },
+        { "name": "Cookies & Cream Shake", "price": 6.79, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

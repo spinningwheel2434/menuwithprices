@@ -1,0 +1,65 @@
+{
+  "name": "Pizza Hut",
+  "slug": "pizza-hut",
+  "initials": "PH",
+  "color": "#dc2626",
+  "primaryCategory": "Pizza",
+  "categories": ["Pizza", "Italian", "Wings", "Fast Food"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US delivery and carryout store estimates",
+  "shortDescription": "Classic pan pizza chain known for Personal Pan Pizzas, Stuffed Crust, Big Dinner Boxes, and WingStreet wings.",
+  "about": "Pizza Hut offers Original Pan, Hand-Tossed, Thin 'N Crispy, and Original Stuffed Crust pizzas alongside Tuscani Pastas, Melts, and WingStreet wings. Carryout specials and multi-item Big Dinner Boxes generally provide far better value than ordering single large specialty pies at menu rate.",
+  "tips": [
+    "Use the Deals tab on PizzaHut.com or the app for Tastemaker and Big Dinner Box bundles before ordering a la carte.",
+    "Choosing carryout eliminates delivery fees and tips, often cutting $8 to $12 off an order.",
+    "Personal Pan Pizzas and Pizza Hut Melts are the most budget-friendly options for solo lunches.",
+    "Confirm local franchise prices at checkout, as metro and coastal stores charge more than suburban locations."
+  ],
+  "faqs": [
+    {
+      "q": "How much does a Large Pizza cost at Pizza Hut?",
+      "a": "A Large 1-Topping Pizza typically costs $13.99 to $17.99 at regular menu rate, while specialty pizzas like Meat Lovers or Supreme range from $19.99 to $23.99."
+    },
+    {
+      "q": "What is included in the Pizza Hut Big Dinner Box?",
+      "a": "The Big Dinner Box generally includes two medium 1-topping pizzas, five breadsticks, and either pasta or eight boneless wings, starting at $19.99 on promotion and $27.49+ at standard menu rates."
+    },
+    {
+      "q": "Does Pizza Hut deliver?",
+      "a": "Yes. Pizza Hut offers delivery through its own stores as well as DoorDash and Uber Eats in most US neighborhoods."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Pizzas",
+      "items": [
+        { "name": "Personal Pan Pizza (1-Topping)", "price": 4.79, "isStartingPrice": true, "bestValue": true },
+        { "name": "Medium 1-Topping Pizza", "price": 11.99, "isStartingPrice": true },
+        { "name": "Large 1-Topping Pizza", "price": 14.99, "isStartingPrice": true },
+        { "name": "Large Pepperoni Lover's Pizza", "price": 18.99, "isStartingPrice": true },
+        { "name": "Large Supreme Pizza", "price": 20.99, "isStartingPrice": true },
+        { "name": "Large Meat Lover's Stuffed Crust Pizza", "price": 23.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Boxes, Melts & Pasta",
+      "items": [
+        { "name": "Pizza Hut Melt (Pepperoni Lover's)", "price": 6.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Tuscani Chicken Alfredo Pasta", "price": 10.49, "isStartingPrice": true },
+        { "name": "My Hut Box (Personal Pan + Side)", "price": 7.49, "isStartingPrice": true },
+        { "name": "Big Dinner Box", "price": 27.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Wings & Sides",
+      "items": [
+        { "name": "Breadsticks (5 pc)", "price": 5.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Cheese Sticks (10 pc)", "price": 7.49, "isStartingPrice": true },
+        { "name": "Boneless Wings (6 pc)", "price": 8.49, "isStartingPrice": true },
+        { "name": "Traditional Wings (6 pc)", "price": 9.49, "isStartingPrice": true },
+        { "name": "Cinnabon Mini Rolls (10 pc)", "price": 6.99, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Dunkin'",
+  "slug": "dunkin",
+  "initials": "DD",
+  "color": "#db2777",
+  "primaryCategory": "Coffee",
+  "categories": ["Coffee", "Donuts", "Breakfast", "Bakery"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US franchise store and Dunkin' app estimates",
+  "shortDescription": "East Coast favorite coffee and donut chain known for iced coffee, Munchkins, breakfast Wake-Up Wraps, and Box O' Joe.",
+  "about": "Dunkin' pairs hot and iced coffee, Cold Brew, and Refreshers with glazed and filled donuts, Munchkins donut holes, bagels, and all-day breakfast sandwiches. Franchise prices vary sharply between New England, New York metro, and suburban markets.",
+  "tips": [
+    "Buying a Half-Dozen or Dozen Donuts lowers the per-donut price noticeably compared with single donut orders.",
+    "Wake-Up Wraps and classic Iced Coffee cost far less than signature espresso lattes and loaded croissant sandwiches.",
+    "Dunkin' Rewards members earn points and receive weekly app-exclusive coffee and meal deals.",
+    "Check your neighborhood store in the Dunkin' app, as NYC and airport stores price significantly higher than suburban shops."
+  ],
+  "faqs": [
+    {
+      "q": "How much is a dozen donuts at Dunkin'?",
+      "a": "A dozen classic donuts typically costs $14.99 to $16.49 across most US stores, while individual donuts run $1.49 to $1.89 each."
+    },
+    {
+      "q": "How much is a medium Iced Coffee at Dunkin'?",
+      "a": "A medium Original Blend Iced Coffee generally costs between $3.19 and $3.99 depending on the market."
+    },
+    {
+      "q": "What is a Box O' Joe?",
+      "a": "Box O' Joe is Dunkin's 96-ounce portable coffee carafe serving about 10 cups, complete with cups, lids, milk, and sweeteners, usually priced around $21.99 to $26.99."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Coffee & Espresso",
+      "items": [
+        { "name": "Hot Original Blend Coffee (Medium)", "price": 2.89, "isStartingPrice": true, "bestValue": true },
+        { "name": "Iced Coffee (Medium)", "price": 3.49, "isStartingPrice": true },
+        { "name": "Cold Brew (Medium)", "price": 4.19, "isStartingPrice": true },
+        { "name": "Iced Latte (Medium)", "price": 4.79, "isStartingPrice": true },
+        { "name": "Iced Macchiato (Medium)", "price": 5.29, "isStartingPrice": true },
+        { "name": "Dunkin' Refresher (Medium)", "price": 4.29, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Donuts & Munchkins",
+      "items": [
+        { "name": "Classic Donut (Single)", "price": 1.69, "isStartingPrice": true, "bestValue": true },
+        { "name": "Munchkins Donut Hole Treats (10 pc)", "price": 4.50, "isStartingPrice": true },
+        { "name": "Munchkins Donut Hole Treats (25 pc)", "price": 8.49, "isStartingPrice": true },
+        { "name": "Half-Dozen Donuts (6 pc)", "price": 9.29, "isStartingPrice": true },
+        { "name": "Dozen Donuts (12 pc)", "price": 15.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Breakfast & Bakery",
+      "items": [
+        { "name": "Hash Browns (6 pc)", "price": 1.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Bacon, Egg & Cheese Wake-Up Wrap", "price": 2.99, "isStartingPrice": true },
+        { "name": "Bacon, Egg & Cheese Bagel Sandwich", "price": 5.79, "isStartingPrice": true },
+        { "name": "Sausage, Egg & Cheese Croissant", "price": 5.79, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Catering",
+      "items": [
+        { "name": "Box O' Joe Coffee Carrier (10 Cups)", "price": 22.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Box O' Joe + Dozen Donuts Bundle", "price": 37.99, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Checkers",
+  "slug": "checkers",
+  "initials": "CH",
+  "color": "#dc2626",
+  "primaryCategory": "Fast Food",
+  "categories": ["Fast Food", "Burgers", "Drive-In", "Chicken"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "US drive-thru and delivery menu estimates",
+  "shortDescription": "Double-drive-thru chain known for Famous Seasoned Fries, the Big Buford, Baconzilla, and late-night value meals.",
+  "about": "Checkers (known as Rally's in several US regions) specializes in bold, value-oriented drive-thru burgers, crispy seasoned fries, Monsterella Stix, and Funnel Cake Fries. Pricing below reflects both in-store value items and major US delivery platform listings, so drive-thru combos may be lower in your neighborhood.",
+  "tips": [
+    "Look for Checkers' Unbeatable Meal Deals and $4 to $5 value boxes at the drive-thru for the lowest combo price.",
+    "Ordering directly at the drive-thru window avoids third-party delivery app markups on Big Buford and Baconzilla combos.",
+    "Checkers Rewards in the mobile app gives frequent free fry and burger coupons.",
+    "Confirm local franchise prices at your nearest Checkers or Rally's location before ordering."
+  ],
+  "faqs": [
+    {
+      "q": "How much is a Big Buford at Checkers?",
+      "a": "A standalone Big Buford typically costs $6.49 to $8.29 across US drive-thru menus, while a Big Buford Combo runs $9.99 to $12.49."
+    },
+    {
+      "q": "Are Checkers and Rally's the same menu?",
+      "a": "Yes. Checkers and Rally's share the same parent company and virtually identical menus, including Famous Seasoned Fries and the Big Buford."
+    },
+    {
+      "q": "What is the cheapest item on the Checkers menu?",
+      "a": "Small Famous Seasoned Fries (around $2.39) and value cheeseburgers or Checkerburgers (around $2.99) are the lowest-cost staples."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Burgers & Sandwiches",
+      "items": [
+        { "name": "All American Cheeseburger", "price": 2.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Smokehouse Cheddar Burger", "price": 4.09, "isStartingPrice": true },
+        { "name": "Spicy Chicken Sandwich", "price": 4.29, "isStartingPrice": true },
+        { "name": "Big Buford", "price": 7.49, "isStartingPrice": true },
+        { "name": "Baconzilla!", "price": 7.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Combos",
+      "items": [
+        { "name": "Big Buford Combo", "price": 10.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Baconzilla! Combo", "price": 11.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Fries & Sides",
+      "items": [
+        { "name": "Famous Seasoned Fries (Small)", "price": 2.19, "isStartingPrice": true, "bestValue": true },
+        { "name": "Famous Seasoned Fries (Large)", "price": 3.99, "isStartingPrice": true },
+        { "name": "Funnel Cake Fries", "price": 3.59, "isStartingPrice": true },
+        { "name": "Monsterella Stix (4 pc)", "price": 3.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Shakes & Drinks",
+      "items": [
+        { "name": "Regular Fountain Soft Drink", "price": 2.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Classic Milkshake", "price": 3.99, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

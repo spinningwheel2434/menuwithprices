@@ -1,0 +1,62 @@
+{
+  "name": "Home Run Inn",
+  "slug": "home-run-inn",
+  "initials": "HR",
+  "color": "#991b1b",
+  "primaryCategory": "Pizza",
+  "categories": ["Pizza", "Italian", "Casual Dining"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "Chicagoland delivery platform and restaurant estimates",
+  "shortDescription": "Chicago-area pizzeria famous for buttery tavern-style thin crust pizza, homemade cheese sticks, and Italian pasta dishes.",
+  "about": "Home Run Inn has served Chicago-style tavern thin-crust pizzas cut into squares since 1947, alongside Italian pasta entrees, toasted cheese sticks, and traditional wings. Because several prices below are sourced from delivery app listings, dine-in and direct carryout orders at Chicagoland locations may cost less.",
+  "tips": [
+    "Ordering carryout directly from a Home Run Inn pizzeria avoids third-party delivery fees and platform markups.",
+    "Sharing a large specialty tavern-style pizza like Chicago's Best or Da Combo gives strong value for groups of three to four.",
+    "Check the pizzeria's lunch specials if you want a personal pizza or pasta plate at a lower midday rate.",
+    "Confirm prices with your specific Chicagoland restaurant, as dining room and delivery pricing can differ."
+  ],
+  "faqs": [
+    {
+      "q": "How much does a pizza cost at Home Run Inn?",
+      "a": "Build-your-own tavern-style cheese pizzas start around $12.95 for smaller sizes and reach $24.00 to $28.75 for large specialty pies on delivery listings."
+    },
+    {
+      "q": "What style of pizza is Home Run Inn known for?",
+      "a": "Home Run Inn is known for Chicago tavern-style thin-crust pizza with a flaky, buttery crust, caramelized cheese edge, and square party cuts."
+    },
+    {
+      "q": "Does Home Run Inn serve pasta and appetizers?",
+      "a": "Yes. Their restaurant menu includes homemade cheese sticks, wings, and pasta entrees such as Rigatoni with Vodka Sauce."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Tavern-Style Pizzas",
+      "items": [
+        { "name": "Build Your Own Cheese Pizza (Small)", "price": 12.95, "isStartingPrice": true, "bestValue": true },
+        { "name": "Chicago's Best Specialty Pizza (Medium)", "price": 17.99, "isStartingPrice": true },
+        { "name": "Da Combo Pizza (Medium)", "price": 18.70, "isStartingPrice": true },
+        { "name": "Laura's Favorite Specialty Pizza (Medium)", "price": 17.55, "isStartingPrice": true },
+        { "name": "Nick's Super Pizza (Large)", "price": 20.70, "isStartingPrice": true },
+        { "name": "Build Your Own Large Specialty Pizza", "price": 28.75, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Appetizers & Wings",
+      "items": [
+        { "name": "Garlic Bread", "price": 5.95, "isStartingPrice": true, "bestValue": true },
+        { "name": "Homemade Traditional Wings", "price": 13.80, "isStartingPrice": true },
+        { "name": "Cheesy Garlic Bread", "price": 13.80, "isStartingPrice": true },
+        { "name": "Homemade Cheese Sticks", "price": 14.95, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Pasta Entrees",
+      "items": [
+        { "name": "Rigatoni with Vodka Sauce", "price": 18.40, "isStartingPrice": true, "bestValue": true },
+        { "name": "Baked Lasagna", "price": 21.50, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

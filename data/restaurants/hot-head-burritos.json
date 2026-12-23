@@ -1,0 +1,62 @@
+{
+  "name": "Hot Head Burritos",
+  "slug": "hot-head-burritos",
+  "initials": "HH",
+  "color": "#b91c1c",
+  "primaryCategory": "Mexican",
+  "categories": ["Mexican", "Fast Casual", "Tacos", "Tex-Mex"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "US delivery listing estimates",
+  "shortDescription": "Build-your-own burrito and bowl chain known for more than a dozen signature sauces ranging from mild to Wild.",
+  "about": "Hot Head Burritos serves customizable burritos, burrito bowls, tacos, quesadillas, and nachos topped with a wide selection of house sauces—from Sweet Habanero and Chipotle Ranch to Mango Habanero. The menu prices listed here come from US delivery platform listings, so ordering directly in-store is often slightly less expensive.",
+  "tips": [
+    "Choose a Li'l Burrito or Li'l Bowl if you want a lighter portion around $10 instead of a full-size entree.",
+    "Ordering in-store or via Hot Head's own pickup app avoids third-party delivery surcharges.",
+    "Many sauces, salsas, and veggies can be layered on your bowl at no additional charge.",
+    "Confirm local store pricing before ordering, as Midwest and regional franchise stores vary."
+  ],
+  "faqs": [
+    {
+      "q": "How much is a burrito or bowl at Hot Head Burritos?",
+      "a": "A regular Burrito or Bowl typically costs $9.49 to $11.99 in-store, while a smaller Li'l Burrito or Li'l Bowl averages $7.49 to $8.99."
+    },
+    {
+      "q": "What are Hot Head Burritos' signature sauces?",
+      "a": "Hot Head Burritos offers over a dozen custom sauces including Mild, Medium, Hot, Wild, Sweet Habanero, Chipotle Ranch, and Garlic Parmesan."
+    },
+    {
+      "q": "Does Hot Head Burritos offer catering?",
+      "a": "Yes. Participating locations offer Taco Bars and Burrito Boxes for group events and office lunches."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Burritos & Bowls",
+      "items": [
+        { "name": "Li'l Burrito", "price": 7.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Li'l Bowl", "price": 7.99, "isStartingPrice": true },
+        { "name": "Regular Burrito", "price": 10.49, "isStartingPrice": true },
+        { "name": "Regular Bowl", "price": 10.49, "isStartingPrice": true },
+        { "name": "Loaded Chicken or Steak Bowl", "price": 11.99, "isStartingPrice": true },
+        { "name": "Power Bowl (Double Protein)", "price": 13.50, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Tacos & Quesadillas",
+      "items": [
+        { "name": "Single Taco", "price": 4.80, "isStartingPrice": true, "bestValue": true },
+        { "name": "Cheese Quesadilla", "price": 7.86, "isStartingPrice": true },
+        { "name": "Deluxe Meat Quesadilla", "price": 12.90, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Sides & Drinks",
+      "items": [
+        { "name": "Fountain Drink", "price": 2.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Chips & Salsa", "price": 3.99, "isStartingPrice": true },
+        { "name": "Chips & Queso", "price": 5.49, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

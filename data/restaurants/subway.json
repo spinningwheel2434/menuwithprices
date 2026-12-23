@@ -1,0 +1,72 @@
+{
+  "name": "Subway",
+  "slug": "subway",
+  "initials": "SW",
+  "color": "#15803d",
+  "primaryCategory": "Sandwiches",
+  "categories": ["Sandwiches", "Deli", "Fast Food", "Salads"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US franchise store and app estimates",
+  "shortDescription": "Customizable submarine sandwich chain offering 6-inch and Footlong subs, Subway Series signatures, wraps, and Sidekicks.",
+  "about": "Subway prepares made-to-order 6-inch and Footlong sandwiches, protein bowls, and salads alongside chef-crafted Subway Series subs and Footlong Sidekicks like pretzels and cookies. Because nearly all US stores are independently franchised, Footlong prices vary notably by neighborhood and promo code availability.",
+  "tips": [
+    "Check the Subway app for rotating BOGO Footlong or $6.99 Footlong promo codes before paying full menu price.",
+    "Classic cold-cut and Veggie Delite subs cost significantly less than steak, bacon, or double-meat Subway Series subs.",
+    "Locations inside airports, hospitals, and retail centers frequently exclude national promo codes and carry higher prices.",
+    "Verify your selected restaurant's live prices in the Subway app before placing a pickup order."
+  ],
+  "faqs": [
+    {
+      "q": "How much does a Footlong sub cost at Subway?",
+      "a": "Classic 6-inch subs usually run $6.49 to $8.49, while Footlong subs generally cost between $10.49 and $14.99 depending on toppings and local franchise pricing."
+    },
+    {
+      "q": "What are Subway Sidekicks?",
+      "a": "Subway Sidekicks are footlong baked snacks including the Footlong Chocolate Chip Cookie (~$5.00+), Auntie Anne's Footlong Pretzel (~$3.00+), Cinnabon Footlong Churro (~$2.00+), and Footlong Dippers (~$3.00+)."
+    },
+    {
+      "q": "Does Subway offer catering?",
+      "a": "Yes. Most Subway locations offer Sub Platters (serving 5 to 9 people) and Giant Subs with advance notice."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Classic 6-Inch Subs",
+      "items": [
+        { "name": "Veggie Delite (6-Inch)", "price": 6.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Cold Cut Combo (6-Inch)", "price": 6.79, "isStartingPrice": true },
+        { "name": "Oven Roasted Turkey (6-Inch)", "price": 7.49, "isStartingPrice": true },
+        { "name": "Italian B.M.T. (6-Inch)", "price": 7.69, "isStartingPrice": true },
+        { "name": "Tuna (6-Inch)", "price": 7.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Footlong & Subway Series Subs",
+      "items": [
+        { "name": "Veggie Delite (Footlong)", "price": 10.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Oven Roasted Turkey (Footlong)", "price": 11.49, "isStartingPrice": true },
+        { "name": "Italian B.M.T. (Footlong)", "price": 11.99, "isStartingPrice": true },
+        { "name": "The Outlaw Steak & Cheese (Footlong)", "price": 13.49, "isStartingPrice": true },
+        { "name": "The Monster (Footlong)", "price": 14.29, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Sidekicks & Snacks",
+      "items": [
+        { "name": "Chocolate Chip Cookie (Single)", "price": 1.39, "isStartingPrice": true, "bestValue": true },
+        { "name": "Cinnabon Footlong Churro", "price": 2.00, "isStartingPrice": true },
+        { "name": "Footlong Dippers", "price": 3.00, "isStartingPrice": true },
+        { "name": "Auntie Anne's Footlong Pretzel", "price": 3.00, "isStartingPrice": true },
+        { "name": "Footlong Chocolate Chip Cookie", "price": 5.00, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Catering",
+      "items": [
+        { "name": "Classic Sandwich Platter (15 Portions)", "price": 44.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Subway Series Platter (15 Portions)", "price": 52.99, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

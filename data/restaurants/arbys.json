@@ -1,0 +1,72 @@
+{
+  "name": "Arby's",
+  "slug": "arbys",
+  "initials": "AR",
+  "color": "#dc2626",
+  "primaryCategory": "Sandwiches",
+  "categories": ["Sandwiches", "Fast Food", "Deli"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US drive-thru and app estimates",
+  "shortDescription": "Roast beef sandwich chain famous for Classic Roast Beef, Beef 'n Cheddar, Curly Fries, and Jamocha Shakes.",
+  "about": "Arby's specializes in thinly sliced roast beef, smoked brisket, Greek gyros, crispy chicken sandwiches, and curly fries. Guests can keep costs low with warm sliders or build full combo meals with mozzarella sticks and Jamocha shakes.",
+  "tips": [
+    "Ordering 2 for $7 Mix 'N Match deals or $1.99–$2.99 Sliders beats full-priced combo meals for budget lunches.",
+    "Check the Arby's app for digital-exclusive sandwich discounts and free curly fries coupons.",
+    "Adding a medium combo upgrade (curly fries and drink) generally adds $3.50 to $4.50 to a sandwich.",
+    "Verify current store prices at your local drive-thru or in the Arby's app, as franchise markets vary."
+  ],
+  "faqs": [
+    {
+      "q": "How much is a Classic Roast Beef sandwich at Arby's?",
+      "a": "A standalone Classic Roast Beef sandwich typically costs $4.49 to $5.49, while a Double Roast Beef runs around $5.99 to $6.99."
+    },
+    {
+      "q": "How much do Arby's Curly Fries cost?",
+      "a": "Small Curly Fries usually start around $2.69, Medium around $3.49, and Large around $4.19."
+    },
+    {
+      "q": "Does Arby's offer delivery?",
+      "a": "Yes. Most Arby's restaurants deliver via the Arby's app, DoorDash, Uber Eats, and Grubhub."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Roast Beef & Classics",
+      "items": [
+        { "name": "Roast Beef Slider", "price": 2.39, "isStartingPrice": true, "bestValue": true },
+        { "name": "Classic Roast Beef", "price": 4.99, "isStartingPrice": true },
+        { "name": "Classic Beef 'n Cheddar", "price": 5.99, "isStartingPrice": true },
+        { "name": "Double Roast Beef", "price": 6.69, "isStartingPrice": true },
+        { "name": "Half Pound Roast Beef", "price": 7.89, "isStartingPrice": true },
+        { "name": "Half Pound Beef 'n Cheddar", "price": 8.69, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Specialty Sandwiches & Gyros",
+      "items": [
+        { "name": "Classic Greek Gyro", "price": 6.29, "isStartingPrice": true, "bestValue": true },
+        { "name": "Crispy Chicken Sandwich", "price": 6.49, "isStartingPrice": true },
+        { "name": "Smokehouse Brisket Sandwich", "price": 7.99, "isStartingPrice": true },
+        { "name": "Reuben Sandwich", "price": 7.69, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Sides & Snacks",
+      "items": [
+        { "name": "Curly Fries (Small)", "price": 2.69, "isStartingPrice": true, "bestValue": true },
+        { "name": "Curly Fries (Medium)", "price": 3.49, "isStartingPrice": true },
+        { "name": "Mozzarella Sticks (4 pc)", "price": 3.99, "isStartingPrice": true },
+        { "name": "Jalapeno Bites (5 pc)", "price": 3.89, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Shakes & Drinks",
+      "items": [
+        { "name": "Medium Fountain Drink", "price": 2.79, "isStartingPrice": true, "bestValue": true },
+        { "name": "Jamocha Shake (Regular)", "price": 3.69, "isStartingPrice": true },
+        { "name": "Orange Cream Shake (Regular)", "price": 3.69, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

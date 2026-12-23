@@ -1,0 +1,81 @@
+{
+  "name": "Starbucks",
+  "slug": "starbucks",
+  "initials": "ST",
+  "color": "#047857",
+  "primaryCategory": "Coffee",
+  "categories": ["Coffee", "Breakfast", "Bakery", "Smoothie & Juice"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "US company-operated and licensed store estimates",
+  "shortDescription": "Nationwide coffeehouse chain serving espresso drinks, cold brews, Refreshers, Frappuccinos, and hot breakfast items.",
+  "about": "Starbucks prices depend on drink size (Tall, Grande, or Venti), store location, and customizations such as extra espresso shots, cold foam, or syrups. Along with hot and iced coffee drinks, cafes offer breakfast sandwiches, egg bites, pastries, and seasonal specialty beverages.",
+  "tips": [
+    "Ordering standard brewed Pike Place coffee or an Iced Shaken Espresso without extra syrups keeps your drink cost significantly lower.",
+    "Starbucks Rewards members earn Stars on every order and receive personalized bonus offers in the mobile app.",
+    "Licensed cafes inside airports, hotels, and grocery stores often charge more than standalone company-operated locations.",
+    "Verify your local cafe's pricing in the Starbucks app, especially when adding cold foam or extra shots."
+  ],
+  "faqs": [
+    {
+      "q": "What is the price of a Grande Latte at Starbucks?",
+      "a": "A Grande Caffe Latte typically costs between $4.25 and $5.45 depending on the city and state, while Cold Brew runs $3.95 to $5.25."
+    },
+    {
+      "q": "Does Starbucks charge extra for non-dairy milk?",
+      "a": "At US company-operated stores, Starbucks removed the upcharge for non-dairy milk substitutions like oat, almond, soy, and coconut milk, though licensed stores may vary."
+    },
+    {
+      "q": "Does Starbucks offer delivery?",
+      "a": "Yes. Starbucks Delivery is available through DoorDash, Uber Eats, and Grubhub, as well as inside the Starbucks app in supported areas."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Hot Coffees",
+      "items": [
+        { "name": "Pike Place Roast Brewed Coffee (Grande)", "price": 3.45, "isStartingPrice": true, "bestValue": true },
+        { "name": "Caffe Americano (Grande)", "price": 4.25, "isStartingPrice": true },
+        { "name": "Caffe Latte (Grande)", "price": 5.25, "isStartingPrice": true },
+        { "name": "Caramel Macchiato (Grande)", "price": 5.95, "isStartingPrice": true },
+        { "name": "White Chocolate Mocha (Grande)", "price": 6.15, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Iced Coffees & Cold Brew",
+      "items": [
+        { "name": "Iced Coffee (Grande)", "price": 4.25, "isStartingPrice": true, "bestValue": true },
+        { "name": "Cold Brew (Grande)", "price": 4.75, "isStartingPrice": true },
+        { "name": "Vanilla Sweet Cream Cold Brew (Grande)", "price": 4.95, "isStartingPrice": true },
+        { "name": "Iced Brown Sugar Oatmilk Shaken Espresso (Grande)", "price": 6.25, "isStartingPrice": true },
+        { "name": "Iced Orange Cream Matcha", "price": 7.75, "isStartingPrice": true, "ticker": true }
+      ]
+    },
+    {
+      "name": "Frappuccinos & Refreshers",
+      "items": [
+        { "name": "Strawberry Acai Refresher (Grande)", "price": 4.75, "isStartingPrice": true, "bestValue": true },
+        { "name": "Dragon Drink (Grande)", "price": 5.25, "isStartingPrice": true },
+        { "name": "Caramel Ribbon Crunch Frappuccino (Grande)", "price": 5.75, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Hot Breakfast",
+      "items": [
+        { "name": "Bacon, Gouda & Egg Sandwich", "price": 4.95, "isStartingPrice": true },
+        { "name": "Double-Smoked Bacon, Cheddar & Egg Sandwich", "price": 5.75, "isStartingPrice": true },
+        { "name": "Spinach, Feta & Egg White Wrap", "price": 4.75, "isStartingPrice": true, "bestValue": true },
+        { "name": "Bacon & Gruyere Egg Bites", "price": 5.45, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Bakery",
+      "items": [
+        { "name": "Birthday Cake Pop", "price": 3.45, "isStartingPrice": true, "bestValue": true },
+        { "name": "Butter Croissant", "price": 4.25, "isStartingPrice": true },
+        { "name": "Iced Lemon Loaf", "price": 4.45, "isStartingPrice": true },
+        { "name": "Chocolate Croissant", "price": 4.45, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

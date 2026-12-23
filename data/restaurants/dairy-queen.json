@@ -1,0 +1,73 @@
+{
+  "name": "Dairy Queen",
+  "slug": "dairy-queen",
+  "initials": "DQ",
+  "color": "#0284c7",
+  "primaryCategory": "Ice Cream",
+  "categories": ["Ice Cream", "Desserts", "Burgers", "Fast Food", "Chicken"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US DQ Grill & Chill franchise estimates",
+  "shortDescription": "Iconic soft-serve and Grill & Chill chain famous for Oreo Blizzard Treats, Chicken Strip Baskets, and Dilly Bars.",
+  "about": "Dairy Queen operates both DQ Treat shops and full DQ Grill & Chill restaurants serving Stackburgers, Chicken Strip Baskets with Texas toast and country gravy, and signature soft-serve Blizzard Treats. Prices vary between Treat-only mall kiosks and standalone Grill & Chill drive-thrus.",
+  "tips": [
+    "Look for the $5 Pick 2 mix-and-match or Original Cheeseburger / 3-Piece Chicken Strip Meal Deal (with fries, drink, and sundae).",
+    "Ordering a Mini or Small Blizzard saves $1.50 to $2.50 over Medium and Large cups.",
+    "DQ mobile app rewards frequently include BOGO Blizzard coupons and discounted Chicken Strip Baskets.",
+    "Verify whether your nearest store is a DQ Treat shop or full DQ Grill & Chill before heading over for hot food."
+  ],
+  "faqs": [
+    {
+      "q": "How much does a Blizzard cost at Dairy Queen?",
+      "a": "A Mini Blizzard typically costs $3.79 to $4.49, a Small runs $4.59 to $5.39, a Medium costs $5.29 to $6.19, and a Large averages $6.29 to $7.29."
+    },
+    {
+      "q": "What comes in a DQ Chicken Strip Basket?",
+      "a": "The 4-piece or 6-piece Chicken Strip Basket comes with crispy chicken strips, fries, a slice of Texas toast, and warm country gravy."
+    },
+    {
+      "q": "Does Dairy Queen sell ice cream cakes?",
+      "a": "Yes. Most Dairy Queen stores carry ready-made 8-inch, 10-inch, and sheet ice cream cakes with fudge and cookie crunch layers."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Blizzard Treats",
+      "items": [
+        { "name": "Oreo Blizzard Treat (Mini)", "price": 3.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Oreo Blizzard Treat (Small)", "price": 4.89, "isStartingPrice": true },
+        { "name": "Reese's Peanut Butter Cup Blizzard (Medium)", "price": 5.59, "isStartingPrice": true },
+        { "name": "Royal New York Cheesecake Blizzard (Large)", "price": 6.79, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Cones, Sundaes & Classics",
+      "items": [
+        { "name": "Kids Vanilla Cone", "price": 2.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Regular Chocolate Dipped Cone", "price": 3.49, "isStartingPrice": true },
+        { "name": "Dilly Bar", "price": 2.99, "isStartingPrice": true },
+        { "name": "Hot Fudge Sundae (Medium)", "price": 3.99, "isStartingPrice": true },
+        { "name": "Peanut Buster Parfait", "price": 5.00, "isStartingPrice": true },
+        { "name": "Banana Split", "price": 5.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Grill & Chill Baskets & Deals",
+      "items": [
+        { "name": "Cheeseburger", "price": 3.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "$5 Pick 2 Mix & Match", "price": 5.00, "isStartingPrice": true },
+        { "name": "Original Cheeseburger Meal Deal", "price": 8.00, "isStartingPrice": true },
+        { "name": "Double Flamethrower Stackburger", "price": 7.69, "isStartingPrice": true },
+        { "name": "4-Piece Chicken Strip Basket", "price": 8.99, "isStartingPrice": true },
+        { "name": "6-Piece Chicken Strip Basket", "price": 10.69, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Ice Cream Cakes",
+      "items": [
+        { "name": "8-Inch Round DQ Ice Cream Cake", "price": 26.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "10-Inch Round DQ Ice Cream Cake", "price": 31.99, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

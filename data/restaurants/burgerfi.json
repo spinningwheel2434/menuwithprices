@@ -1,0 +1,70 @@
+{
+  "name": "BurgerFi",
+  "slug": "burgerfi",
+  "initials": "BU",
+  "color": "#16a34a",
+  "primaryCategory": "Burgers",
+  "categories": ["Burgers", "Craft Burgers", "Fast Casual", "Vegetarian & Vegan"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "US delivery platform and restaurant estimates",
+  "shortDescription": "Eco-focused craft burger chain serving all-natural Angus beef, Wagyu burgers, VegeFi plant patties, and hand-cut fries.",
+  "about": "BurgerFi specializes in 100% natural, antibiotic-free Angus beef burgers, Wagyu specialty burgers like The CEO, vegetarian VegeFi patties, cage-free chicken tenders, and hand-cut fries. Note that the pricing shown below reflects US delivery listing estimates, so in-restaurant dining or direct pickup may be lower.",
+  "tips": [
+    "Ordering in-store or directly through BurgerFi's pickup portal generally saves 10% to 20% over delivery app prices.",
+    "Sharing a Regular order of hand-cut fries or Cry + Fry (fries + onion rings) cuts down side costs for two people.",
+    "The classic BurgerFi Cheeseburger offers two Angus patties at a lower price point than Wagyu specialty burgers.",
+    "Check your nearest BurgerFi restaurant online for current local store pricing and lunch specials."
+  ],
+  "faqs": [
+    {
+      "q": "How much does a BurgerFi Cheeseburger cost?",
+      "a": "A Single BurgerFi Cheeseburger starts around $7.29 to $7.99 in-store, while a Double BurgerFi Cheeseburger runs $9.99 to $13.19 and The CEO Wagyu burger reaches $15.59."
+    },
+    {
+      "q": "Does BurgerFi have vegetarian options?",
+      "a": "Yes. The VegeFi Burger features a quinoa-and-veggie patty topped with white cheddar, lettuce, tomato, and BurgerFi sauce."
+    },
+    {
+      "q": "Does BurgerFi offer delivery?",
+      "a": "Yes. BurgerFi is available on Uber Eats, DoorDash, and Grubhub as well as direct ordering in select markets."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Craft Burgers",
+      "items": [
+        { "name": "Single BurgerFi Cheeseburger", "price": 7.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "BurgerFi Cheeseburger", "price": 11.99, "isStartingPrice": true },
+        { "name": "VegeFi Burger (Vegetarian)", "price": 10.99, "isStartingPrice": true },
+        { "name": "Ultimate Bacon Cheeseburger", "price": 13.99, "isStartingPrice": true },
+        { "name": "Rodeo Burger", "price": 13.99, "isStartingPrice": true },
+        { "name": "The CEO Wagyu Burger", "price": 15.59, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Chicken & Dogs",
+      "items": [
+        { "name": "All-Beef Hot Dog", "price": 7.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Fried Chicken Tenders (3 pc)", "price": 10.79, "isStartingPrice": true },
+        { "name": "Spicy Fi'ed Chicken Sandwich", "price": 12.79, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Fries & Onion Rings",
+      "items": [
+        { "name": "Regular Hand-Cut Fries", "price": 4.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Sweet Potato Waffle Fries", "price": 5.99, "isStartingPrice": true },
+        { "name": "Beer-Battered Onion Rings", "price": 7.19, "isStartingPrice": true },
+        { "name": "Cry + Fry (Fries & Onion Rings)", "price": 9.59, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Custard Shakes & Drinks",
+      "items": [
+        { "name": "Freestyle Soft Drink", "price": 3.79, "isStartingPrice": true, "bestValue": true },
+        { "name": "Frozen Custard Shake", "price": 6.49, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

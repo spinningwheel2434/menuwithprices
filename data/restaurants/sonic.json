@@ -1,0 +1,74 @@
+{
+  "name": "Sonic Drive-In",
+  "slug": "sonic",
+  "initials": "SO",
+  "color": "#2563eb",
+  "primaryCategory": "Drive-In",
+  "categories": ["Drive-In", "Burgers", "Fast Food", "Hot Dogs", "Ice Cream"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US Sonic Drive-In and app estimates",
+  "shortDescription": "Carhop drive-in chain famous for Cherry Limeades, Sonic Blasts, tater tots, Footlong Coneys, and custom sodas.",
+  "about": "Sonic Drive-In blends classic carhop service with burgers, chili cheese coneys, popcorn chicken, tater tots, and an expansive menu of customizable slushes, limeades, and ice cream Sonic Blasts. Ordering through the Sonic app unlocks half-price drinks and slushes all day.",
+  "tips": [
+    "Order drinks and slushes in the Sonic app to get half-price beverages anytime, not just during afternoon Happy Hour.",
+    "Check the $1.99 Menu and Big Deal Meals ($7 or $9 tiers) for budget burgers, Tender Wraps, small floats, and mini slushes.",
+    "Route 44 (44 oz) drinks offer the best ounce-for-ounce value if you are ordering a limeade or slush.",
+    "Confirm local drive-in stall prices in the Sonic app, as franchise locations vary by region."
+  ],
+  "faqs": [
+    {
+      "q": "When is Sonic Happy Hour?",
+      "a": "In-stall Happy Hour typically runs 2:00 PM to 4:00 PM daily for half-price drinks and slushes, while the Sonic app offers half-price drinks all day."
+    },
+    {
+      "q": "How much is a Sonic Cheeseburger combo?",
+      "a": "A standalone Sonic Cheeseburger runs roughly $4.99 to $5.99, while the combo with tots or fries and a drink averages $8.99 to $10.49."
+    },
+    {
+      "q": "How much is a Route 44 Cherry Limeade at Sonic?",
+      "a": "At regular menu price, a Route 44 Cherry Limeade costs around $3.99 to $4.49, or roughly $2.00 to $2.25 during half-price app/Happy Hour pricing."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Burgers & Big Deal Meals",
+      "items": [
+        { "name": "Jr. Bacon Cheeseburger ($1.99 Menu)", "price": 1.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Quarter Pound Double Cheeseburger", "price": 4.29, "isStartingPrice": true },
+        { "name": "SONIC Cheeseburger", "price": 5.49, "isStartingPrice": true },
+        { "name": "Sonic Smasher Burger", "price": 6.50, "isStartingPrice": true },
+        { "name": "Triple SONIC Smasher", "price": 8.69, "isStartingPrice": true },
+        { "name": "Big Deal Meal ($7 Tier)", "price": 7.00, "isStartingPrice": true },
+        { "name": "SONIC Cheeseburger Combo", "price": 9.49, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Hot Dogs & Chicken",
+      "items": [
+        { "name": "Corn Dog", "price": 2.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Chili Cheese Coney", "price": 4.19, "isStartingPrice": true },
+        { "name": "Footlong Quarter Pound Coney", "price": 5.49, "isStartingPrice": true },
+        { "name": "Crispy Chicken Sandwich", "price": 5.79, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Sides & Snacks",
+      "items": [
+        { "name": "Tots (Medium)", "price": 3.19, "isStartingPrice": true, "bestValue": true },
+        { "name": "Chili Cheese Tots (Medium)", "price": 4.29, "isStartingPrice": true },
+        { "name": "Mozzarella Sticks (4 pc)", "price": 4.29, "isStartingPrice": true },
+        { "name": "Handmade Onion Rings (Medium)", "price": 3.59, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Drinks & Blasts",
+      "items": [
+        { "name": "Medium Cherry Limeade", "price": 3.19, "isStartingPrice": true, "bestValue": true },
+        { "name": "Route 44 Ocean Water", "price": 3.99, "isStartingPrice": true },
+        { "name": "Classic Milkshake (Medium)", "price": 4.59, "isStartingPrice": true },
+        { "name": "Oreo SONIC Blast (Medium)", "price": 5.49, "isStartingPrice": true }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Little Caesars",
+  "slug": "little-caesars",
+  "initials": "LC",
+  "color": "#ea580c",
+  "primaryCategory": "Pizza",
+  "categories": ["Pizza", "Fast Food", "Italian"],
+  "popular": true,
+  "updatedMonth": "December 2026",
+  "priceSourceNote": "typical US Hot-N-Ready carryout and app estimates",
+  "shortDescription": "Value-focused carryout pizza chain famous for Hot-N-Ready Pepperoni pizzas, Crazy Bread, and ExtraMostBestest pies.",
+  "about": "Little Caesars centers on affordable carryout pizzas—including Classic Hot-N-Ready Cheese and Pepperoni pies, ExtraMostBestest pizzas with extra cheese and toppings, and Detroit-style Deep!Deep! Dish pizzas—alongside Crazy Bread and Italian Cheese Bread. Pizza Portal pickup lets guests skip the counter line.",
+  "tips": [
+    "Hot-N-Ready Classic Cheese and Pepperoni pizzas remain one of the lowest-priced large carryout pizzas nationwide.",
+    "Ordering in-store or for Pizza Portal pickup avoids delivery fees and delivery app markups.",
+    "Crazy Combo (Crazy Bread + Crazy Sauce) is cheaper together than buying sauce separately.",
+    "Prices vary slightly between states like California or New York and Midwest stores—confirm your store's pricing online."
+  ],
+  "faqs": [
+    {
+      "q": "How much is a Hot-N-Ready pizza at Little Caesars?",
+      "a": "A Large Classic Hot-N-Ready Cheese or Pepperoni pizza typically costs between $6.99 and $8.99 depending on the US region."
+    },
+    {
+      "q": "What is the difference between Classic and ExtraMostBestest?",
+      "a": "ExtraMostBestest pizzas add extra cheese and extra pepperoni over the Classic pie for roughly $1 to $1.50 more."
+    },
+    {
+      "q": "Does Little Caesars deliver?",
+      "a": "Yes. Little Caesars offers delivery through its mobile app and website (fulfilled by third-party drivers) at slightly higher prices than carryout."
+    }
+  ],
+  "menuCategories": [
+    {
+      "name": "Hot-N-Ready & Classic Pizzas",
+      "items": [
+        { "name": "Large Classic Cheese Pizza", "price": 5.99, "isStartingPrice": true, "bestValue": true },
+        { "name": "Large Classic Pepperoni Pizza", "price": 5.99, "isStartingPrice": true },
+        { "name": "ExtraMostBestest Pepperoni Pizza", "price": 6.99, "isStartingPrice": true },
+        { "name": "ExtraMostBestest Sausage Pizza", "price": 10.85, "isStartingPrice": true },
+        { "name": "3 Meat Treat Pizza", "price": 12.07, "isStartingPrice": true },
+        { "name": "Detroit-Style Deep!Deep! Dish Pepperoni", "price": 12.07, "isStartingPrice": true },
+        { "name": "Deep Dish Slices-N-Stix", "price": 9.63, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Lunch Combos & Sides",
+      "items": [
+        { "name": "Crazy Sauce Cup", "price": 1.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Crazy Bread (8 pc)", "price": 4.53, "isStartingPrice": true },
+        { "name": "Crazy Combo (Crazy Bread + Sauce)", "price": 4.99, "isStartingPrice": true },
+        { "name": "Italian Cheese Bread", "price": 6.02, "isStartingPrice": true },
+        { "name": "Stuffed Crazy Bread", "price": 7.90, "isStartingPrice": true },
+        { "name": "4-Slice Deep Dish Lunch Combo", "price": 6.99, "isStartingPrice": true }
+      ]
+    },
+    {
+      "name": "Wings & Drinks",
+      "items": [
+        { "name": "2-Liter Pepsi", "price": 3.49, "isStartingPrice": true, "bestValue": true },
+        { "name": "Caesar Wings (8 pc)", "price": 8.49, "isStartingPrice": true }
+      ]
+    }
+  ]
+}
